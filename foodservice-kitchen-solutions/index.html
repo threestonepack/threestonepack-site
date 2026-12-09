@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>Object.defineProperties(window,{YF_FRONT_BASE:{value:window.location.origin+"/"},YF_DATA_BASE:{value:"https:\/\/www.3lei.com\/"}});</script>
+<script>
+const YFLPS = new Proxy({}, {
+  get(target, prop) {
+    if (typeof prop === 'symbol') {
+      return target[prop]
+    }
+    return prop in target ? target[prop] : String(prop)
+  }
+});
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodservice &amp; Kitchen Solutions</title>
+    <meta name="keywords" content="Foodservice &amp; Kitchen Solutions">
+    <meta name="description" content="Range of cooking bags includes steam-cooking bags for the oven or microwave, oven roasting bags (polyester or nylon), BBQ/oven bags and more.">
+    <meta name="canonical" content="https://www.3lei.com/foodservice-kitchen-solutions">
+    <link rel="icon" href="/uploads/11/02/b9/25/bbc273a4dd41ffd0/logo-thumbs.png">
+    <link rel="apple-touch-icon" href="/uploads/11/02/b9/25/bbc273a4dd41ffd0/logo-thumbs.png">
+    <meta name="msapplication-TileImage" content="/uploads/11/02/b9/25/bbc273a4dd41ffd0/logo-thumbs.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap v5 CSS -->
+    <link rel="stylesheet" href="/assets-admin/lib/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="/assets-admin/lib/fontawesome-free-7.1.0-web/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <style>
+        /* Floating WhatsApp contact */
+        .floatbar {
+            position: fixed;
+            top: min(calc(50% - 40px), calc(100vh - 282px));
+            right: 0;
+            z-index: 1040;
+            transform: translateY(-50%);
+        }
+
+        .floatbar__cell {
+            position: relative;
+        }
+
+        .floatbar__btn {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            margin: 4px 0;
+            padding: 0;
+            border: 0;
+            border-radius: 26px 0 0 26px;
+            background: #003082 !important;
+            color: #fff;
+            font-size: 21px;
+            cursor: pointer;
+            transition: filter .2s, border-radius .18s ease;
+            box-shadow: 0 4px 14px #08223e33;
+        }
+
+        .floatbar__btn b {
+            position: absolute;
+            top: 0;
+            right: 100%;
+            display: flex;
+            align-items: center;
+            height: 100%;
+            padding: 0 16px 0 20px;
+            border-radius: 26px 0 0 26px;
+            background: inherit;
+            font-size: 13px;
+            font-weight: 800;
+            white-space: nowrap;
+            visibility: hidden;
+            opacity: 0;
+            transform: translateX(8px);
+            transition: opacity .18s, transform .18s, visibility .18s;
+            pointer-events: auto;
+        }
+
+        .floatbar__btn:is(:hover, :focus-visible) {
+            border-radius: 0;
+            filter: brightness(1.12);
+        }
+
+        .floatbar__btn:is(:hover, :focus-visible) b {
+            visibility: visible;
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .floatbar__panel {
+            position: absolute;
+            top: 50%;
+            right: calc(100% + 10px);
+            max-width: calc(100vw - 72px);
+            max-height: calc(100vh - 40px);
+            overflow: auto;
+            padding: 14px;
+            border: 1px solid #e3e9ee;
+            background: #fff;
+            box-shadow: 0 18px 40px #06355f2e;
+            transform: translateY(-50%);
+        }
+
+        .floatbar__panel-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-bottom: 12px;
+            color: #06355f;
+            font-size: 13px;
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
+        .floatbar__close {
+            padding: 0 2px;
+            border: 0;
+            background: transparent;
+            color: #697887;
+            font-size: 15px;
+            line-height: 1;
+            cursor: pointer;
+        }
+
+        .floatbar__close:hover {
+            color: #06355f;
+        }
+
+        .floatbar__panel img {
+            display: block;
+            width: 150px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid #e3e9ee;
+        }
+
+        .floatbar__panel-cta {
+            display: block;
+            margin-top: 12px;
+            padding: 10px;
+            background: #003082 !important;
+            color: #fff;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: .4px;
+            text-transform: uppercase;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .floatbar__panel-cta:hover,
+        .floatbar__panel-cta:focus-visible {
+            background: #1fb857;
+            color: #fff;
+        }
+
+        .floatbar__panel[hidden] {
+            display: none;
+        }
+
+        @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+            .floatbar__panel {
+                border-color: #ffffffb3;
+                background: #ffffffe6;
+                -webkit-backdrop-filter: blur(18px) saturate(150%);
+                backdrop-filter: blur(18px) saturate(150%);
+                box-shadow: 0 18px 40px #06355f2e, inset 0 1px 0 #ffffffcc;
+            }
+
+            @media (min-width: 768px) {
+                .floatbar__btn,
+                .floatbar__btn b {
+                    -webkit-backdrop-filter: blur(14px) saturate(160%);
+                    backdrop-filter: blur(14px) saturate(160%);
+                }
+
+                .floatbar__btn {
+                    background: #25d366d9;
+                    box-shadow: 0 4px 14px #08223e2e, inset 0 0 0 1px #ffffff2e;
+                }
+            }
+        }
+
+        .floatbar .floatbar__btn--contact {
+            background: #06467e;
+        }
+
+        .floatbar .floatbar__btn--facebook {
+            background: #1877f2;
+        }
+
+        .floatbar .floatbar__btn--instagram {
+            background: #c13584;
+        }
+
+        .floatbar .floatbar__btn--top {
+            background: #06467e;
+        }
+
+        .floatbar a.floatbar__btn {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 767.98px) {
+            .floatbar {
+                display: flex;
+                top: auto;
+                right: 0;
+                bottom: 0;
+                left: 0;
+                transform: none;
+            }
+
+            .floatbar__cell {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .floatbar__btn {
+                width: 100%;
+                height: 50px;
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .floatbar__btn b {
+                display: none;
+            }
+
+            .floatbar__panel {
+                position: fixed;
+                top: auto;
+                right: 10px;
+                bottom: 60px;
+                left: 10px;
+                width: auto;
+                max-width: none;
+                max-height: calc(100vh - 70px);
+                transform: none;
+            }
+
+            .floatbar__panel-head {
+                white-space: normal;
+            }
+
+            .floatbar__panel img {
+                width: 180px;
+            }
+
+            body:has(.floatbar) {
+                padding-bottom: 50px;
+            }
+        }
+    </style>
+    <script>let navActive = ''; </script>
+    <script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","name":"Breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.3lei.com\/"},{"@type":"ListItem","position":2,"name":"Markets","item":"https:\/\/www.3lei.com\/markets"},{"@type":"ListItem","position":3,"name":"Foodservice & Kitchen Solutions"}]}]}</script>    <script>navActive = 'Markets';</script>  <!--Start of Tawk.to Script-->
+  <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+      var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+      s1.async=true;
+      s1.src='https://embed.tawk.to/6ab378a83ed33f343c4a768a/1k36gukka';
+      s1.charset='UTF-8';
+      s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+    })();
+  </script>
+  <!--End of Tawk.to Script-->
+<script>Object.assign(YFLPS, {"\u63d0\u4ea4\u5931\u8d25":"Submission failed","\u8bf7\u8f93\u5165\u9a8c\u8bc1\u7801":"Please enter the verification code","\u9a8c\u8bc1\u7801":"Verification code","\u70b9\u51fb\u5237\u65b0":"Click Refresh","\u53d6\u6d88":"Cancel","\u786e\u5b9a":"Confirm"}); window.YF_LANG_PATH = "";</script>
+<script src="/assets-admin/js/dataset.js"></script>
+<meta name="google-site-verification" content="YnFVYDknGsAcmwbpjwBb0X4Kj21fQpRTJD3ybItBaoQ">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N6XCWSC8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script type="application/ld+json" data-system-structured-data="1">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.3lei.com/foodservice-kitchen-solutions#system-webpage","url":"https://www.3lei.com/foodservice-kitchen-solutions","name":"Foodservice \u0026 Kitchen Solutions","description":"Range of cooking bags includes steam-cooking bags for the oven or microwave, oven roasting bags (polyester or nylon), BBQ/oven bags and more."}]}</script>
+<meta name="robots" content="noindex, nofollow"></head>
+<body id="page-top">
+
+
+    <header class="sticky-top">        
+
+        <nav class="navbar navbar-expand-lg navbar-sonoco">
+            <div class="container position-relative">
+                <a class="navbar-brand" href="/">
+                    <img class="nav-logo-img" src="/uploads/11/02/b9/25/bbc273a4dd41ffd0/logo.png" alt="Logo" referrerpolicy="no-referrer">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-lg-auto align-items-lg-center">
+                                            <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/products">
+                            Products                        </a>
+                        <button class="nav-mobile-toggle" type="button" aria-expanded="false" aria-label="Toggle Products">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                                            <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/cooking-bags-liners/">
+                        Cooking Bags &amp; Liners                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Cooking Bags &amp; Liners">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/roasting-bag/">
+                        Roasting Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/turkey-oven-bag/">
+                        Turkey Oven Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/slow-cooker-liner/">
+                        Slow Cooker Liner                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/pan-liner/">
+                        Pan Liner                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/microwave-steaming-bag/">
+                        Microwave Steaming Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/bbq-grilling-bag/">
+                        BBQ Grilling Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/high-heat-cook-chill-bag/">
+                        High Heat Cook &amp; Chill Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/heat-shrink-pan-cover/">
+                        Heat-Shrink Pan Cover                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/elastic-pan-cover/">
+                        Elastic Pan Cover                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/post-harvest-storage-and-curing/">
+                        Post-Harvest Storage &amp; Curing                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Post-Harvest Storage &amp; Curing">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/herb-drying-storage-bag/">
+                        Herb Drying Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/multi-use-large-turkey-bag/">
+                        Multi Use Large Turkey Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/plant-curing-bag/">
+                        Plant Curing Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/tote-liner/">
+                        Tote Liner                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/drum-and-can-liner/">
+                        Drum &amp; Can Liner                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/multi-use-vacuum-storage-bag/">
+                        Multi Use Vacuum Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/child-resistant-mylar-bag/">
+                        Child-Resistant Mylar Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/mylar-pouch/">
+                        Mylar Pouch                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/food-storage-bags/">
+                        Food Storage Bags                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Food Storage Bags">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/vacuum-sealer-bag-roll/">
+                        Vacuum Seal Bag Pre-cut / Roll                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/slider-freezer-bag/">
+                        Slider &amp; Freezer Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/ice-cube-bag/">
+                        Ice Cube Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/brining-bag/">
+                        Brining Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/anti-fog-hot-chicken-bag/">
+                        Anti-fog Hot Chicken Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/dry-aging-bag/">
+                        Dry Aging Bag                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/bakery-packaging-bags/">
+                        Bakery Packaging Bags                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Bakery Packaging Bags">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/halloween-treat-bag/">
+                        Halloween Treat Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/cookie-and-candy-bag/">
+                        Cookie &amp; Candy Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/block-bottom-opp-bag/">
+                        Block Bottom OPP Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/piping-bag/">
+                        Piping Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/bread-bag/">
+                        Bread Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/triangle-sandwich-bag/">
+                        Triangle Sandwich Bag                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/baby-care-packaging-bags/">
+                        Baby Care Packaging Bags                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Baby Care Packaging Bags">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/eco-breast-milk-storage-bag/">
+                        Eco Breast Milk Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/spouted-milk-storage-bag/">
+                        Spouted Milk Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/reusable-baby-food-pouch/">
+                        Reusable Baby Food Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/microwave-sterilizer-bag/">
+                        Microwave Sterilizer Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/milk-powder-storage-bag/">
+                        Milk Powder Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/odor-sealing-bag/">
+                        Odor Sealing Bag                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/stand-up-pouches/">
+                        Stand Up Pouches                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Stand Up Pouches">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/stand-up-pouch/">
+                        Stand Up Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/spout-pouch/">
+                        Spout Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/flat-bottom-pouch/">
+                        Flat Bottom Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/irregular-shaped-pouch/">
+                        Irregular Shaped Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/three-side-seal-pouch/">
+                        Three-Side Seal Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/side-gusset-pouch/">
+                        Side Gusset Pouch                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/recycable-packaging-bags/">
+                        Recyclable Packaging Bags                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Recyclable Packaging Bags">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/recyclable-milk-storage-bag/">
+                        Recyclable Milk Storage Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/eco-turkey-bag-pan-liner/">
+                        ECO Turkey Bag &amp; Pan Liner                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/recyclable-retort-pouch/">
+                        Recyclable Retort Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/recyclable-stand-up-pouch/">
+                        Recyclable Stand Up Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/recyclable-spout-pouch/">
+                        Recyclable Spout Pouch                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/recycable-flat-bottom-pouch/">
+                        Recycable Flat Bottom Pouch                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                <li class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="/products/functional-packagings/">
+                        Functional &amp; Others Packaging                    </a>
+                    <button class="dropdown-submenu-toggle" type="button" aria-expanded="false" aria-label="Toggle Functional &amp; Others Packaging">
+                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="dropdown-menu">
+                                        <li>
+                    <a class="dropdown-item" href="/product/nylon-cleanroom-bag/">
+                        Nylon Cleanroom Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/aluminum-barrier-packaging/">
+                        Aluminum Barrier Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/high-barrier-packaging/">
+                        High Barrier Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/digital-packaging/">
+                        Digital Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/automatic-packaging-film/">
+                        Automatic Packaging Film                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/pre-opened-bag-in-roll/">
+                        Pre-Opened Bag In Roll                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/opp-header-bag/">
+                        OPP Header Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/garment-bag/">
+                        Garment Bag                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/product/baby-ziplock-storage-bag/">
+                        Baby Ziplock Storage Bag                    </a>
+                </li>
+                                    </ul>
+                </li>
+                                        </ul>
+                    </li>
+                                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/markets/">
+                            Markets                        </a>
+                        <button class="nav-mobile-toggle" type="button" aria-expanded="false" aria-label="Toggle Markets">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                                            <li>
+                    <a class="dropdown-item" href="/foodservice-kitchen-solutions/">
+                        Foodservice &amp; Kitchen                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/markets/post-harvest-storage-and-curing/">
+                        Post-Harvest Storage &amp; Curing                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/household-packaging-solutions/">
+                        Household Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/baby-care-packaging-solutions/">
+                        Baby Care Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/food-beverage-packaging-solutions/">
+                        Food &amp; Beverage Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/sustainable-packaging-solutions/">
+                        Sustainable Packaging                    </a>
+                </li>
+                                <li>
+                    <a class="dropdown-item" href="/functional-others-packaging-solutions/">
+                        Functional &amp; Others Packaging                    </a>
+                </li>
+                                        </ul>
+                    </li>
+                                        <li class="nav-item">
+                        <a class="nav-link" href="/sustainability/">
+                            Sustainability                        </a>
+                    </li>
+                                        <li class="nav-item">
+                        <a class="nav-link" href="/about/">
+                            About                        </a>
+                    </li>
+                                        <li class="nav-item">
+                        <a class="nav-link" href="/news/">
+                            News                        </a>
+                    </li>
+                                        </ul>
+
+                    <div class="d-flex gap-3 ms-lg-3 mt-3 mt-lg-0 flex-lg-row align-items-lg-center">
+                        <a class="nav-btn-contact border-0" href="/contact-us/">Contact</a>
+                        <a href="#" class="search-trigger"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></a>
+                        <div class="header-search-box position-absolute end-0">
+                            <form class="nav-search-form" action="https://www.3lei.com/search" method="get" role="search">
+                                <label class="visually-hidden" for="navSearchInput">Search</label>
+                                <input class="nav-search-input" id="navSearchInput" type="search" name="q" value="" placeholder="Search" autocomplete="off">
+                                <button class="nav-search-btn" type="submit" aria-label="Search">
+                                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        
+<section class="site-breadcrumb-section">
+  <div class="container">
+    <nav class="site-breadcrumb-wrap" aria-label="Breadcrumb">
+      <ol class="site-breadcrumb">
+                              <li class="site-breadcrumb-item"><a href="/">Home</a></li>
+                                        <li class="site-breadcrumb-item"><a href="/markets/">Markets</a></li>
+                                        <li class="site-breadcrumb-item is-current" aria-current="page">Foodservice &amp; Kitchen Solutions</li>
+                        </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="banner first-section">
+  <div class="container">
+    <div class="product-banner-heading">
+      <h1 class="product-banner-title">Foodservice &amp; Kitchen Solutions</h1>
+    </div>
+    <div class="product-banner market-banner">      
+      <div class="product-banner-content d-flex flex-column p-0">        
+        <div class="product-banner-description">          
+          <p>We provide practical and reliable packaging solutions designed for foodservice operations and everyday kitchen applications. From food preparation and cooking to storage, transportation, and serving, our products are developed to help improve efficiency, food protection, and ease of use.</p>
+<p>Our solutions include <strong>oven bags, roasting bags, pan liners, food bags, vacuum bags, steaming bags,</strong> <strong>cook &amp; chill bags, shrink cover, pan cover and other specialty packaging products</strong> for a wide range of foodservice and kitchen needs.</p>
+<p>With flexible customization, responsive product development, and consistent manufacturing quality, we work closely with customers to develop solutions that meet their specific product, packaging, and application requirements.</p>
+<p><strong>From the kitchen to the table, we help make food handling simpler, cleaner, and more efficient.</strong></p>        </div>
+        <div class="market-action mt-3">
+            <a href="#contact" class="btn story-btn">Request Free Samples</a>
+                    </div>    
+                        <div class="market-label mt-3">
+          <ul>
+                          <li>FDA 21 CFR</li>
+                          <li>LFGB</li>
+                          <li>EU 10/2011</li>
+                          <li>BRC Factory</li>
+                          <li>BPA-Free</li>
+                      </ul>
+        </div>
+            
+      </div>
+      <div class="product-banner-image p-0">
+        <img src="/uploads/ea/23/58/08/29cc55025d8f29f4/Foodservice-Kitchen-Solutions.jpg.webp" alt="Foodservice &amp; Kitchen Solutions" class="img-fluid w-100 h-auto object-fit-contain" referrerpolicy="no-referrer">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="partner-advantages-section">
+  <div class="container">
+    <div class="partner-advantages-head">
+      <h2 class="partner-advantages-title">Who We Serve</h2>      
+      <p>Built to power every stage of your food packaging journey - from private-label development to distribution and foodservice.</p>
+    </div>
+    <div class="market-serve-box">     
+                  <div class="marker-serve-item">
+                        <h4 class="serve-title">Retail &amp; Private Label</h4>
+            <div class="serve-content">
+              <p>Supermarkets &amp; grocery chains  |  Kitchenware &amp; housewares importers | Private-label brands</p>
+                            <ul>
+                                <li><b>Reliable Year-Round Supply &mdash;</b>consistent production capacity for your demand cycles.</li>
+                                <li><b>Custom Brand Printing &mdash;</b>  up to 9 colors for strong shelf differentiation.</li>
+                                <li><b>Private-Label Development &mdash;</b>from product specifications to finished packaging.</li>
+                                <li><b>Artwork &amp; Labeling Support &mdash;</b>helping simplify EU &amp; US market requirements.</li>
+                                <li><b>Sales-Ready Product Data &mdash;</b>performance and cost-per-use information to support your sales team.</li>
+                              </ul>
+                          </div>
+          </div>
+                  <div class="marker-serve-item">
+                        <h4 class="serve-title">Foodservice &amp; Distributor</h4>
+            <div class="serve-content">
+              <p>Wholesale club &amp; cash &amp; carry distributors  |  E-commerce fulfilment partners  |  Kitchen supply wholesalers</p>
+                            <ul>
+                                <li><b>Flexible Packaging Formats &mdash;</b>retail packs, bulk cases, and channel-specific configurations.</li>
+                                <li><b>Mixed-SKU Consolidation &mdash;</b>combine multiple products in one shipment to reduce logistics complexity.</li>
+                                <li><b>Private-Spec Development &mdash;</b>customized dimensions, materials, thickness, and sealing performance.</li>
+                                <li><b>Consistent Quality &amp; Supply &mdash;</b>reliable production for repeat orders and ongoing distribution.</li>
+                                <li><b>Distribution-Friendly Packing &mdash;</b>optimized case and pallet configurations for easier handling and transport.</li>
+                              </ul>
+                          </div>
+          </div>
+              
+    </div>
+  </div>
+</section>
+
+<section class="partner-advantages-section bg-white">
+  <div class="container">
+    <div class="partner-advantages-head">
+      <h2 class="partner-advantages-title">Solutions by Application</h2>      
+      <p>Every product designed around a real kitchen need &mdash; from retail-ready convenience to back-of-house efficiency.</p>
+    </div>
+    <div class="market-app-box">
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/21/6f/fa/d5/d25d6e3d7311256d/1-roasting-bag.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-purple)">
+                  <div class="product-icon" style="border:1px solid var(--color-purple)">
+                    <img src="/uploads/40/de/2d/ca/5bea1cf73a21d258/1.-Roasting-Bag.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">Oven Roasting &amp; Everyday Cooking</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Juicy inside. Golden outside. Easy cleanup. </b></p><p>Heat-resistant roasting bags help lock in moisture and flavor while keeping ovens cleaner. Perfect for chicken, beef, pork, vegetables, and family-size roasts. Season. Roast. Serve.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/roasting-bag/">Roasting Bag</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/9d/2e/1e/48/6b444bee7c756f9f/2-turkey-oven-bag.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-blue)">
+                  <div class="product-icon" style="border:1px solid var(--color-blue)">
+                    <img src="/uploads/1c/a2/b2/b3/14e56f8c383da6d3/2.-Turkey-Oven-Bag.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">Turkey Roasting &amp; Harvest Storage</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>From oven to garden. One bag. Multiple possibilities. </b></p><p>Large, durable oven bags are ideal for whole-turkey roasting and can also be used for storing freshly harvested fruits, vegetables, and garden produce. Roast. Harvest. Store.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/turkey-oven-bag/">Turkey Oven Bag</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/d0/16/28/98/fb138772421b486e/3-slow-cooker-liner.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-orange)">
+                  <div class="product-icon" style="border:1px solid var(--color-orange)">
+                    <img src="/uploads/2b/26/ed/d5/4a08c416ec7bbbca/3.-Slow-Cooker-Liner.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">Slow Cooking &amp; One-Pot Meals</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Tender meals. Less mess. More convenience. </b></p><p>Durable slow cooker liners make cleanup effortless while keeping food and flavors contained. Perfect for pulled pork, stews, soups, and other slow-cooked favorites. Cook. Lift. Clean.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/slow-cooker-liner/">Slow Cooker Liner</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/67/38/9b/71/f63fec0009ce1879/4-pan-liner.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-purple)">
+                  <div class="product-icon" style="border:1px solid var(--color-purple)">
+                    <img src="/uploads/6c/0f/a8/f2/8efad83d09aa2d57/4.-Pan-Liner.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">Baking &amp; Pan Protection</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Less sticking. Less scrubbing. More baking. </b></p><p>Convenient pan liners provide a clean cooking surface and make food release and cleanup easier. Ideal for roasting pans, baking trays, casseroles, and everyday oven cooking. Line. Cook. Lift.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/pan-liner/">Pan Liner</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/ec/19/ef/9b/b8cb0dc27c023dd9/5-microwave-steaming-bag.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-blue)">
+                  <div class="product-icon" style="border:1px solid var(--color-blue)">
+                    <img src="/uploads/7e/60/50/01/9d8cec235761184d/Microwave-Sterilizer-Bag.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">Microwave Steaming &amp; Quick Meals</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Steam fast. Lock in freshness. Enjoy better meals. </b></p><p>Microwave steaming bags feature a convenient steam vent to release pressure while helping retain moisture and flavor. Perfect for vegetables, seafood, and quick microwave meals. Fill. Steam. Serve.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/microwave-sterilizer-bag/">Microwave Sterilizer Bag</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/45/a6/8f/e9/7130c66be842bca6/6-BBQ-grilling-bag.jpg.webp">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-orange)">
+                  <div class="product-icon" style="border:1px solid var(--color-orange)">
+                    <img src="/uploads/09/41/0b/cd/aa538a983132b601/6.-BBQ-Grilling-Bag.png.webp" alt="">
+                  </div>
+                  <h3 class="product-list-name">BBQ Grilling &amp; Outdoor Cooking</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Grill more. Mess less. Flavor stays in.</b></p><p>Heat-resistant grilling bags help contain marinades, juices, and small food pieces while keeping grills cleaner. Perfect for seafood, vegetables, chicken, and marinated meats. Fill. Grill. Enjoy.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/bbq-grilling-bag/">BBQ Grilling Bag</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/c7/e4/96/be/ff3c7648160f6fd9/High-Heat-Cook-Chill-Bag.png">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-purple)">
+                  <div class="product-icon" style="border:1px solid var(--color-purple)">
+                    <img src="/uploads/c9/bb/82/75/57839a58a47e9eca/High-Heat-cook-chill-Bag.png" alt="">
+                  </div>
+                  <h3 class="product-list-name">Batch Cooking &amp; Rapid Chilling		</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Hot Fill. Rapid Chill. Extended Storage.</b></p><p>Convenient cook &amp; chill bags seal food tightly for hot filling and rapid cooling. They preserve freshness and simplify HACCP-compliant storage. Ideal for gastronomy, catering, commercial kitchens, and batch meal prep. Seal. Chill. Store.</p><p></p>                </div>
+                <div class="app-product">
+                  <a href="/product/high-heat-cook-chill-bag/">High Heat Cook &amp; Chill Bag</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/d7/b1/f5/e0/4d63932aa556a270/Oven-Reheating-Secure-Transport.png">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-blue)">
+                  <div class="product-icon" style="border:1px solid var(--color-blue)">
+                    <img src="/uploads/5a/2e/bb/12/d7b56f48888ddc29/Heat-Shrink-Pan-Cover.png" alt="">
+                  </div>
+                  <h3 class="product-list-name">Oven Reheating &amp; Secure Transport			</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Tight wrap. Secure seal. Stackable storage.</b></p><p>Heat-activated shrink covers conform tightly over food pans to lock in freshness and block contaminants. Ideal for oven reheating, bulk food storage, and catering displays. Fill. Heat. Storage.</p>                </div>
+                <div class="app-product">
+                  <a href="/product/heat-shrink-pan-cover/">Heat-Shrink Pan Cover</a>
+                </div>
+              </div>
+          </div>
+                  <div class="marker-app-item partner-advantage-card">
+            <div class="position-relative">
+                <img src="/uploads/99/41/56/58/41dbc7d5ba46e864/Pan-Cover.png">
+                <div class="product-text px-3 py-2 w-100 position-absolute bottom-0" style="background-color:var(--color-orange)">
+                  <div class="product-icon" style="border:1px solid var(--color-orange)">
+                    <img src="/uploads/0e/19/f7/33/5208e21f3b31e6ee/Elastic-Pan-Cover.png" alt="">
+                  </div>
+                  <h3 class="product-list-name">Prep Protection &amp; Cold Storage		</h3>
+                </div> 
+            </div>             
+              <div class="app-text">
+                <div><p><b>Easy stretch. Dust shield. Wash-free hygiene.</b></p><p>Elastic pan covers stretch over gastronorm pans to shield food from dust, moisture, and pests. Ideal for prep stations, cold holding, proofing, and walk-in storage. Stretch. Cover. Discard.</p><p></p>                </div>
+                <div class="app-product">
+                  <a href="/product/elastic-pan-cover/">Elastic Pan Cover</a>
+                </div>
+              </div>
+          </div>
+              
+    </div>
+  </div>
+</section>
+
+<section class="partner-advantages-section">
+  <div class="container">
+    <div class="partner-advantages-head">
+      <h2 class="partner-advantages-title">Private Label   |  OEM Manufacturing</h2>
+      <p class="partner-advantages-text">From Market Insight to Packaging Solutions</p>
+    </div>
+    
+    <div class="oem-box mb-5">
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-solid fa-download"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">Material Expertise</h3>
+              <p class="oem-content">Select the right material structure for your product, protection and application.</p>
+          </div>
+        </div>
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-solid fa-box"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">Structural Development</h3>
+              <p class="oem-content">From pouches and bags to specialty packaging, we develop formats around how your product is used.</p>
+          </div>
+        </div>
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-solid fa-cube"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">Custom Printing</h3>
+              <p class="oem-content">High-quality printing that builds brands. Digital capabilities that respond fast, low minimums, rapid turnaround.</p>
+          </div>
+        </div>
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">OEM &amp; ODM</h3>
+              <p class="oem-content">From your artwork or initial idea to finished packaging, our team supports the complete development process.</p>
+          </div>
+        </div>
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-solid fa-area-chart"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">Quality &amp; Compliance</h3>
+              <p class="oem-content">Manufacturing systems and quality controls designed to meet demanding international market requirements.</p>
+          </div>
+        </div>
+              <div class="oem-item">
+          <div class="icon">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <div class="text">
+              <h3 class="oem-title">Scalable Production</h3>
+              <p class="oem-content">From new product launches to large-scale programs, production is built around consistency and supply reliability.</p>
+          </div>
+        </div>
+          </div>
+
+    <div class="story-box">
+        <div class="story-item">
+          <h4 class="story-title">30+</h4>
+          <p class="story-text">Years Manufacturing</p>
+        </div>
+        <div class="story-item">
+          <h4 class="story-title">50+</h4>
+          <p class="story-text">Export Countries</p>
+        </div>
+        <div class="story-item">
+          <h4 class="story-title">600M+</h4>
+          <p class="story-text">Bags Produced / Year</p>
+        </div>
+        <div class="story-item">
+          <h4 class="story-title">5-7</h4>
+          <p class="story-text">Days to Free Sampies</p>
+        </div>
+    </div>
+    <div class="market-action mt-4 text-center">
+        <a href="/contact-us/" class="btn story-btn">Have a Packaging Project in Mind? Discuss Your Packaging Project<i class="fa-solid fa-arrow-right-long"></i></a>
+    </div> 
+  </div>
+</section>
+
+<section id="contact" class="contact-form-section" style="background-color: #EEF2F8;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="contact-us-title">Want to know more?</h2>
+      <p class="contact-us-text">Tell us more so we can connect you with the right person for your request. Threestone respects your privacy and will only use your personal data to respond to your inquiry.</p>
+    </div>
+    <div class="row g-5">
+      <div class="col-md-7">
+        <div class="market-form-box">
+    <form class="market-form" method="post" action="https://www.3lei.com/apis/dataset/submit">
+    <input type="hidden" name="id" value="4">
+    <input type="hidden" name="data[captcha_code]" value="">
+    <div class="row g-3">
+        <div class="col-md-6">
+            <div class="input-box">
+                <label class="input-label">Full Name<span>*</span></label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[fullName]" required>
+            </div>  
+        </div>
+        <div class="col-md-6">
+            <div class="input-box">
+                <label class="input-label">Work Email<span>*</span></label>
+                <input type="email" class="form-control common-contact-input p-2 border-1" name="data[email]" required>
+            </div>  
+        </div>
+        <div class="col-md-6">
+            <div class="input-box">
+                <label class="input-label">Company<span>*</span></label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[fullName]" required>
+            </div>  
+        </div>
+        <div class="col-md-6">
+            <div class="input-box">
+                <label class="input-label">Country</label>
+                <select class="form-select common-contact-input p-2 border-1" name="data[country]">
+                    <option value="" disabled selected>Country</option>
+                    <option value="none">None</option>
+                    <option value="Afghanistan">Afghanistan</option>
+                    <option value="Albania">Albania</option>
+                    <option value="Algeria">Algeria</option>
+                    <option value="American Samoa">American Samoa</option>
+                    <option value="Andorra">Andorra</option>
+                    <option value="Angola">Angola</option>
+                    <option value="Anguilla">Anguilla</option>
+                    <option value="Antarctica">Antarctica</option>
+                    <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Armenia">Armenia</option>
+                    <option value="Aruba">Aruba</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Austria">Austria</option>
+                    <option value="Azerbaijan">Azerbaijan</option>
+                    <option value="Bahamas">Bahamas</option>
+                    <option value="Bahrain">Bahrain</option>
+                    <option value="Bangladesh">Bangladesh</option>
+                    <option value="Barbados">Barbados</option>
+                    <option value="Belarus">Belarus</option>
+                    <option value="Belgium">Belgium</option>
+                    <option value="Belize">Belize</option>
+                    <option value="Benin">Benin</option>
+                    <option value="Bermuda">Bermuda</option>
+                    <option value="Bhutan">Bhutan</option>
+                    <option value="Bolivia">Bolivia</option>
+                    <option value="Bosnia and Herzegovina">Bosnia and Herzegovina</option>
+                    <option value="Botswana">Botswana</option>
+                    <option value="Brazil">Brazil</option>
+                    <option value="British Indian Ocean Territory">British Indian Ocean Territory</option>
+                    <option value="British Virgin Islands">British Virgin Islands</option>
+                    <option value="Brunei">Brunei</option>
+                    <option value="Bulgaria">Bulgaria</option>
+                    <option value="Burkina Faso">Burkina Faso</option>
+                    <option value="Burundi">Burundi</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Cambodia">Cambodia</option>
+                    <option value="Cameroon">Cameroon</option>
+                    <option value="Cape Verde">Cape Verde</option>
+                    <option value="Cayman Islands">Cayman Islands</option>
+                    <option value="Central African Republic">Central African Republic</option>
+                    <option value="Chad">Chad</option>
+                    <option value="Chile">Chile</option>
+                    <option value="China">China</option>
+                    <option value="Christmas Island">Christmas Island</option>
+                    <option value="Cocos (Keeling) Islands">Cocos (Keeling) Islands</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Comoros">Comoros</option>
+                    <option value="Congo">Congo</option>
+                    <option value="Cook Islands">Cook Islands</option>
+                    <option value="Costa Rica">Costa Rica</option>
+                    <option value="Croatia">Croatia</option>
+                    <option value="Cuba">Cuba</option>
+                    <option value="Cura?ao">Cura?ao</option>
+                    <option value="Cyprus">Cyprus</option>
+                    <option value="Czech Republic">Czech Republic</option>
+                    <option value="C?te d&rsquo;Ivoire">C?te d&rsquo;Ivoire</option>
+                    <option value="Democratic Republic of the Congo">Democratic Republic of the Congo</option>
+                    <option value="Denmark">Denmark</option>
+                    <option value="Djibouti">Djibouti</option>
+                    <option value="Dominica">Dominica</option>
+                    <option value="Dominican Republic">Dominican Republic</option>
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Egypt">Egypt</option>
+                    <option value="El Salvador">El Salvador</option>
+                    <option value="Equatorial Guinea">Equatorial Guinea</option>
+                    <option value="Eritrea">Eritrea</option>
+                    <option value="Estonia">Estonia</option>
+                    <option value="Ethiopia">Ethiopia</option>
+                    <option value="Falkland Islands">Falkland Islands</option>
+                    <option value="Faroe Islands">Faroe Islands</option>
+                    <option value="Fiji">Fiji</option>
+                    <option value="Finland">Finland</option>
+                    <option value="France">France</option>
+                    <option value="French Guiana">French Guiana</option>
+                    <option value="French Polynesia">French Polynesia</option>
+                    <option value="French Southern Territories">French Southern Territories</option>
+                    <option value="Gabon">Gabon</option>
+                    <option value="Gambia">Gambia</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Ghana">Ghana</option>
+                    <option value="Gibraltar">Gibraltar</option>
+                    <option value="Greece">Greece</option>
+                    <option value="Greenland">Greenland</option>
+                    <option value="Grenada">Grenada</option>
+                    <option value="Guadeloupe">Guadeloupe</option>
+                    <option value="Guam">Guam</option>
+                    <option value="Guatemala">Guatemala</option>
+                    <option value="Guernsey">Guernsey</option>
+                    <option value="Guinea">Guinea</option>
+                    <option value="Guinea-Bissau">Guinea-Bissau</option>
+                    <option value="Guyana">Guyana</option>
+                    <option value="Haiti">Haiti</option>
+                    <option value="Honduras">Honduras</option>
+                    <option value="Hong Kong S.A.R., China">Hong Kong S.A.R., China</option>
+                    <option value="Hungary">Hungary</option>
+                    <option value="Iceland">Iceland</option>
+                    <option value="India">India</option>
+                    <option value="Indonesia">Indonesia</option>
+                    <option value="Iran">Iran</option>
+                    <option value="Iraq">Iraq</option>
+                    <option value="Ireland">Ireland</option>
+                    <option value="Isle of Man">Isle of Man</option>
+                    <option value="Israel">Israel</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Jamaica">Jamaica</option>
+                    <option value="Japan">Japan</option>
+                    <option value="Jersey">Jersey</option>
+                    <option value="Jordan">Jordan</option>
+                    <option value="Kazakhstan">Kazakhstan</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="Kiribati">Kiribati</option>
+                    <option value="Kuwait">Kuwait</option>
+                    <option value="Kyrgyzstan">Kyrgyzstan</option>
+                    <option value="Laos">Laos</option>
+                    <option value="Latvia">Latvia</option>
+                    <option value="Lebanon">Lebanon</option>
+                    <option value="Lesotho">Lesotho</option>
+                    <option value="Liberia">Liberia</option>
+                    <option value="Libya">Libya</option>
+                    <option value="Liechtenstein">Liechtenstein</option>
+                    <option value="Lithuania">Lithuania</option>
+                    <option value="Luxembourg">Luxembourg</option>
+                    <option value="Macao S.A.R., China">Macao S.A.R., China</option>
+                    <option value="Macedonia">Macedonia</option>
+                    <option value="Madagascar">Madagascar</option>
+                    <option value="Malawi">Malawi</option>
+                    <option value="Malaysia">Malaysia</option>
+                    <option value="Maldives">Maldives</option>
+                    <option value="Mali">Mali</option>
+                    <option value="Malta">Malta</option>
+                    <option value="Marshall Islands">Marshall Islands</option>
+                    <option value="Martinique">Martinique</option>
+                    <option value="Mauritania">Mauritania</option>
+                    <option value="Mauritius">Mauritius</option>
+                    <option value="Mayotte">Mayotte</option>
+                    <option value="Mexico">Mexico</option>
+                    <option value="Micronesia">Micronesia</option>
+                    <option value="Moldova">Moldova</option>
+                    <option value="Monaco">Monaco</option>
+                    <option value="Mongolia">Mongolia</option>
+                    <option value="Montenegro">Montenegro</option>
+                    <option value="Montserrat">Montserrat</option>
+                    <option value="Morocco">Morocco</option>
+                    <option value="Mozambique">Mozambique</option>
+                    <option value="Myanmar">Myanmar</option>
+                    <option value="Namibia">Namibia</option>
+                    <option value="Nauru">Nauru</option>
+                    <option value="Nepal">Nepal</option>
+                    <option value="Netherlands">Netherlands</option>
+                    <option value="New Caledonia">New Caledonia</option>
+                    <option value="New Zealand">New Zealand</option>
+                    <option value="Nicaragua">Nicaragua</option>
+                    <option value="Niger">Niger</option>
+                    <option value="Nigeria">Nigeria</option>
+                    <option value="Niue">Niue</option>
+                    <option value="Norfolk Island">Norfolk Island</option>
+                    <option value="North Korea">North Korea</option>
+                    <option value="Northern Mariana Islands">Northern Mariana Islands</option>
+                    <option value="Norway">Norway</option>
+                    <option value="Oman">Oman</option>
+                    <option value="Pakistan">Pakistan</option>
+                    <option value="Palau">Palau</option>
+                    <option value="Palestinian Territory">Palestinian Territory</option>
+                    <option value="Panama">Panama</option>
+                    <option value="Papua New Guinea">Papua New Guinea</option>
+                    <option value="Paraguay">Paraguay</option>
+                    <option value="Peru">Peru</option>
+                    <option value="Philippines">Philippines</option>
+                    <option value="Pitcairn">Pitcairn</option>
+                    <option value="Poland">Poland</option>
+                    <option value="Portugal">Portugal</option>
+                    <option value="Puerto Rico">Puerto Rico</option>
+                    <option value="Qatar">Qatar</option>
+                    <option value="Romania">Romania</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Rwanda">Rwanda</option>
+                    <option value="R&eacute;union">R&eacute;union</option>
+                    <option value="Saint Barth&eacute;lemy">Saint Barth&eacute;lemy</option>
+                    <option value="Saint Helena">Saint Helena</option>
+                    <option value="Saint Kitts and Nevis">Saint Kitts and Nevis</option>
+                    <option value="Saint Lucia">Saint Lucia</option>
+                    <option value="Saint Pierre and Miquelon">Saint Pierre and Miquelon</option>
+                    <option value="Saint Vincent and the Grenadines">Saint Vincent and the Grenadines</option>
+                    <option value="Samoa">Samoa</option>
+                    <option value="San Marino">San Marino</option>
+                    <option value="Sao Tome and Principe">Sao Tome and Principe</option>
+                    <option value="Saudi Arabia">Saudi Arabia</option>
+                    <option value="Senegal">Senegal</option>
+                    <option value="Serbia">Serbia</option>
+                    <option value="Seychelles">Seychelles</option>
+                    <option value="Sierra Leone">Sierra Leone</option>
+                    <option value="Singapore">Singapore</option>
+                    <option value="Slovakia">Slovakia</option>
+                    <option value="Slovenia">Slovenia</option>
+                    <option value="Solomon Islands">Solomon Islands</option>
+                    <option value="Somalia">Somalia</option>
+                    <option value="South Africa">South Africa</option>
+                    <option value="South Korea">South Korea</option>
+                    <option value="South Sudan">South Sudan</option>
+                    <option value="Spain">Spain</option>
+                    <option value="Sri Lanka">Sri Lanka</option>
+                    <option value="Sudan">Sudan</option>
+                    <option value="Suriname">Suriname</option>
+                    <option value="Svalbard and Jan Mayen">Svalbard and Jan Mayen</option>
+                    <option value="Swaziland">Swaziland</option>
+                    <option value="Sweden">Sweden</option>
+                    <option value="Switzerland">Switzerland</option>
+                    <option value="Syria">Syria</option>
+                    <option value="Taiwan China">Taiwan China</option>
+                    <option value="Tajikistan">Tajikistan</option>
+                    <option value="Tanzania">Tanzania</option>
+                    <option value="Thailand">Thailand</option>
+                    <option value="Timor-Leste">Timor-Leste</option>
+                    <option value="Togo">Togo</option>
+                    <option value="Tokelau">Tokelau</option>
+                    <option value="Tonga">Tonga</option>
+                    <option value="Trinidad and Tobago">Trinidad and Tobago</option>
+                    <option value="Tunisia">Tunisia</option>
+                    <option value="Turkey">Turkey</option>
+                    <option value="Turkmenistan">Turkmenistan</option>
+                    <option value="Turks and Caicos Islands">Turks and Caicos Islands</option>
+                    <option value="Tuvalu">Tuvalu</option>
+                    <option value="U.S. Virgin Islands">U.S. Virgin Islands</option>
+                    <option value="Uganda">Uganda</option>
+                    <option value="Ukraine">Ukraine</option>
+                    <option value="United Arab Emirates">United Arab Emirates</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="United States Minor Outlying Islands">United States Minor Outlying Islands</option>
+                    <option value="Uruguay">Uruguay</option>
+                    <option value="Uzbekistan">Uzbekistan</option>
+                    <option value="Vanuatu">Vanuatu</option>
+                    <option value="Vatican">Vatican</option>
+                    <option value="Venezuela">Venezuela</option>
+                    <option value="Viet Nam">Viet Nam</option>
+                    <option value="Wallis and Futuna">Wallis and Futuna</option>
+                    <option value="Western Sahara">Western Sahara</option>
+                    <option value="Yemen">Yemen</option>
+                    <option value="Zambia">Zambia</option>
+                    <option value="Zimbabwe">Zimbabwe</option>
+
+                </select>
+            </div>
+        </div>
+        <div class="col-md-12">
+            <div class="input-box">
+                <label class="input-label">I'm interested in</label>
+                <select class="form-select common-contact-input p-2 border-1" name="data[interested]">
+                    <option value="Oven / Roasting Bags">Oven / Roasting Bags</option>
+                    <option value="Oven / Roasting Bags2">Oven / Roasting Bags2</option>
+                </select>
+            </div>  
+        </div>
+        <div class="col-md-12">
+            <div class="input-box">
+                <label class="input-label">Message (optional)</label>
+                <textarea style="border-color: var(--brand-primary);" class="form-control common-contact-input common-contact-textarea p-2 border-1" name="data[message]" rows="5" placeholder="Target market, quantities, sizes, or anything else that helps us quote faster."></textarea>
+            </div>  
+        </div>
+        <div class="col-12 pt-1">
+            <button type="submit" class="btn common-contact-submit">Request Free Samples</button>
+        </div>
+        <div class="col-12">
+            <p style="color:#999;">Free stock samples ship in 5-7 days. We only use your data to respond to your inquiry.</p>
+        </div>
+    </div>
+    </form>
+</div>      </div>
+      <div class="col-md-5">
+        <div class="market-contact-box">
+            <h3 class="market-contact-box-title">Prefer to talk?</h3>
+            <p class="market-contact-box-text">
+              Our export team is online during Asia and EU business hours-message us directly for the fastest answer.            </p>
+            <a id="whatBtn" target="_blank" rel="noopener nofollow" href="https://wa.me/8618059241318" class="btn"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+            <div class="footer-contact-block footer-contact-item m-0">
+                <span class="footer-icon text-white"><i class="fa-regular fa-envelope"></i></span>
+                <div>
+                                                                <a class="text-white" href="mailto:sales@3lei.com">sales@3lei.com</a>
+                                        </div>
+            </div>
+            <div class="footer-contact-block footer-contact-item m-0">
+                <span class="footer-icon text-white"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                    <a class="text-white" href="tel:+86%20592-550%201369">+86 592-550 1369</a>
+                </div>
+            </div>
+            <hr>
+            <ul class="box-list">
+              <li>FDA</li>
+              <li>LFGB</li>
+              <li>EU 10/2011</li>
+              <li>BRC</li>
+              <li>ISO 9001</li>
+              <li>BPA-Free</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row footer-main-row gx-lg-5 gx-4">
+                <div class="col-12 col-lg-4 footer-contact-col">
+                    <h6 class="footer-heading">Contact</h6>
+                    <div class="footer-contact-block footer-address-block">
+                        <p>
+                          <b>Address:</b>
+                          <span>117 Siming Yuan, Tong'an Muster Industrial Zone, Xiamen, China</span>
+                        </p>
+                    </div>
+
+                    <div class="footer-contact-block footer-contact-item">
+                        <span class="footer-icon"><i class="fa-solid fa-phone"></i></span>
+                        <div>
+                            <a href="tel:+86%20592-550%201369">+86 592-550 1369</a>
+                            <a href="tel:+86%20180%205924%201318">+86 180 5924 1318</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact-block footer-contact-item">
+                        <span class="footer-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <div>
+                                                                                        <a href="mailto:sales@3lei.com">sales@3lei.com</a>
+                                                            <a href="mailto:sales@threestone.com.cn">sales@threestone.com.cn</a>
+                                                    </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 footer-nav-col footer-products-col">
+                    <h6 class="footer-heading">Products</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="/products/cooking-bags-liners/">Cooking Bags &amp; Liners</a></li>
+                        <li><a href="/products/Food-Storage-Bags/">Food Storage Bags</a></li>
+                        <li><a href="/products/Bakery-Packagings">Bakery Packagings</a></li>
+                        <li><a href="/products/Baby-care-Packagings">Baby-care Packagings</a></li>
+                        <li><a href="/products/Stand-up-Pouch">Stand up Pouches</a></li>
+                        <li><a href="/products/Recycable-Packagings">Recyclable Packagings</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 footer-nav-col footer-solution-col">
+                    <h6 class="footer-heading">Markets</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="/Foodservice-Kitchen-Solutions/">Foodservice &amp; Kitchen</a></li>
+                        <li><a href="/Household-Packaging-Solutions/">Household Packaging</a></li>
+                        <li><a href="/Baby-care-Packaging-Solutions/">Baby-care Packaging</a></li>
+                        <li><a href="/Food-Beverage-Packaging-Solutions/">Food &amp; Beverage Packaging</a></li>
+                        <li><a href="/Sustainable-Packaging-Solutions/">Sustainable Packaging</a></li>
+                        <li><a href="/functional-others-packaging-solutions/">Functional &amp; Others Packaging</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-2 footer-nav-col footer-more-col">
+                    <h6 class="footer-heading">More</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/sustainability/">Sustainability</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/contact-us/">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-socials">
+                                      <a href="https://www.facebook.com/people/Threestone-Custom-Packaging/61595626925343/" target="_blank" rel="nofollow" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                                                                            <a href="https://www.instagram.com/threestone_packaging" target="_blank" rel="nofollow" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                  </div>
+                <p class="footer-copy-text">Copyright By &copy; Xiamen Threestone Packing Material Co., Ltd.</p>
+            </div>
+        </div>
+    </footer>
+        <div class="floatbar" aria-label="Contact us">
+                    <div class="floatbar__cell">
+                <button class="floatbar__btn" type="button" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="floatbar-whatsapp">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    <b aria-hidden="true">WhatsApp</b>
+                </button>
+                <div class="floatbar__panel" id="floatbar-whatsapp" hidden>
+                    <div class="floatbar__panel-head">
+                        <span>Scan to chat on WhatsApp</span>
+                        <button class="floatbar__close" type="button" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+                    </div>
+                    <img src="/uploads/0c/21/ba/b1/9769f2096cc97c73/whatsapp.jpg" alt="WhatsApp QR code" width="150" height="150" loading="lazy">
+                    <a class="floatbar__panel-cta" href="https://wa.me/8618059241318" target="_blank" rel="noopener">Open WhatsApp directly</a>
+                </div>
+            </div>
+                <div class="floatbar__cell">
+            <button class="floatbar__btn floatbar__btn--contact" type="button" data-bs-toggle="modal" data-bs-target="#floatbar-contact" aria-haspopup="dialog" aria-controls="floatbar-contact" aria-label="Contact Us">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <b aria-hidden="true">Contact Us</b>
+            </button>
+        </div>
+                    <div class="floatbar__cell">
+                <a class="floatbar__btn floatbar__btn--facebook" href="https://www.facebook.com/people/Threestone-Custom-Packaging/61595626925343/" target="_blank" rel="noopener" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                    <b aria-hidden="true">Facebook</b>
+                </a>
+            </div>
+                            <div class="floatbar__cell">
+                <a class="floatbar__btn floatbar__btn--instagram" href="https://www.instagram.com/threestone_packaging" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    <b aria-hidden="true">Instagram</b>
+                </a>
+            </div>
+                <div class="floatbar__cell">
+            <a class="floatbar__btn floatbar__btn--top" href="#page-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+                <b aria-hidden="true">Back to top</b>
+            </a>
+        </div>
+    </div>
+
+    <div class="modal fade" id="floatbar-contact" tabindex="-1" aria-labelledby="floatbar-contact-title" aria-hidden="true" data-bs-focus="false">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="floatbar-contact-title">Contact Us</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body overflow-hidden">
+                    <div class="row g-4 g-xl-5 align-items-center">      
+    <div class="col-lg-12">
+    <div class="contact-form-box">
+        <form class="common-contact-form" method="post" action="https://www.3lei.com/apis/dataset/submit">
+        <input type="hidden" name="id" value="2">
+        <input type="hidden" name="data[captcha_code]" value="">
+        <div class="row g-3">
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* First Name</label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[firstName]" placeholder="* First Name" required>
+            </div>                
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* Last Name</label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[lastName]" placeholder="* Last Name" required>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* City</label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[city]" placeholder="* City" required>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* Country</label>
+                <select class="form-select common-contact-input p-2 border-1" name="data[country]" required>
+                    <option value="" disabled selected>* Country</option>
+                    <option value="none">None</option>
+                    <option value="Afghanistan">Afghanistan</option>
+                    <option value="Albania">Albania</option>
+                    <option value="Algeria">Algeria</option>
+                    <option value="American Samoa">American Samoa</option>
+                    <option value="Andorra">Andorra</option>
+                    <option value="Angola">Angola</option>
+                    <option value="Anguilla">Anguilla</option>
+                    <option value="Antarctica">Antarctica</option>
+                    <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Armenia">Armenia</option>
+                    <option value="Aruba">Aruba</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Austria">Austria</option>
+                    <option value="Azerbaijan">Azerbaijan</option>
+                    <option value="Bahamas">Bahamas</option>
+                    <option value="Bahrain">Bahrain</option>
+                    <option value="Bangladesh">Bangladesh</option>
+                    <option value="Barbados">Barbados</option>
+                    <option value="Belarus">Belarus</option>
+                    <option value="Belgium">Belgium</option>
+                    <option value="Belize">Belize</option>
+                    <option value="Benin">Benin</option>
+                    <option value="Bermuda">Bermuda</option>
+                    <option value="Bhutan">Bhutan</option>
+                    <option value="Bolivia">Bolivia</option>
+                    <option value="Bosnia and Herzegovina">Bosnia and Herzegovina</option>
+                    <option value="Botswana">Botswana</option>
+                    <option value="Brazil">Brazil</option>
+                    <option value="British Indian Ocean Territory">British Indian Ocean Territory</option>
+                    <option value="British Virgin Islands">British Virgin Islands</option>
+                    <option value="Brunei">Brunei</option>
+                    <option value="Bulgaria">Bulgaria</option>
+                    <option value="Burkina Faso">Burkina Faso</option>
+                    <option value="Burundi">Burundi</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Cambodia">Cambodia</option>
+                    <option value="Cameroon">Cameroon</option>
+                    <option value="Cape Verde">Cape Verde</option>
+                    <option value="Cayman Islands">Cayman Islands</option>
+                    <option value="Central African Republic">Central African Republic</option>
+                    <option value="Chad">Chad</option>
+                    <option value="Chile">Chile</option>
+                    <option value="China">China</option>
+                    <option value="Christmas Island">Christmas Island</option>
+                    <option value="Cocos (Keeling) Islands">Cocos (Keeling) Islands</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Comoros">Comoros</option>
+                    <option value="Congo">Congo</option>
+                    <option value="Cook Islands">Cook Islands</option>
+                    <option value="Costa Rica">Costa Rica</option>
+                    <option value="Croatia">Croatia</option>
+                    <option value="Cuba">Cuba</option>
+                    <option value="Cura?ao">Cura?ao</option>
+                    <option value="Cyprus">Cyprus</option>
+                    <option value="Czech Republic">Czech Republic</option>
+                    <option value="C?te d&rsquo;Ivoire">C?te d&rsquo;Ivoire</option>
+                    <option value="Democratic Republic of the Congo">Democratic Republic of the Congo</option>
+                    <option value="Denmark">Denmark</option>
+                    <option value="Djibouti">Djibouti</option>
+                    <option value="Dominica">Dominica</option>
+                    <option value="Dominican Republic">Dominican Republic</option>
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Egypt">Egypt</option>
+                    <option value="El Salvador">El Salvador</option>
+                    <option value="Equatorial Guinea">Equatorial Guinea</option>
+                    <option value="Eritrea">Eritrea</option>
+                    <option value="Estonia">Estonia</option>
+                    <option value="Ethiopia">Ethiopia</option>
+                    <option value="Falkland Islands">Falkland Islands</option>
+                    <option value="Faroe Islands">Faroe Islands</option>
+                    <option value="Fiji">Fiji</option>
+                    <option value="Finland">Finland</option>
+                    <option value="France">France</option>
+                    <option value="French Guiana">French Guiana</option>
+                    <option value="French Polynesia">French Polynesia</option>
+                    <option value="French Southern Territories">French Southern Territories</option>
+                    <option value="Gabon">Gabon</option>
+                    <option value="Gambia">Gambia</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Ghana">Ghana</option>
+                    <option value="Gibraltar">Gibraltar</option>
+                    <option value="Greece">Greece</option>
+                    <option value="Greenland">Greenland</option>
+                    <option value="Grenada">Grenada</option>
+                    <option value="Guadeloupe">Guadeloupe</option>
+                    <option value="Guam">Guam</option>
+                    <option value="Guatemala">Guatemala</option>
+                    <option value="Guernsey">Guernsey</option>
+                    <option value="Guinea">Guinea</option>
+                    <option value="Guinea-Bissau">Guinea-Bissau</option>
+                    <option value="Guyana">Guyana</option>
+                    <option value="Haiti">Haiti</option>
+                    <option value="Honduras">Honduras</option>
+                    <option value="Hong Kong S.A.R., China">Hong Kong S.A.R., China</option>
+                    <option value="Hungary">Hungary</option>
+                    <option value="Iceland">Iceland</option>
+                    <option value="India">India</option>
+                    <option value="Indonesia">Indonesia</option>
+                    <option value="Iran">Iran</option>
+                    <option value="Iraq">Iraq</option>
+                    <option value="Ireland">Ireland</option>
+                    <option value="Isle of Man">Isle of Man</option>
+                    <option value="Israel">Israel</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Jamaica">Jamaica</option>
+                    <option value="Japan">Japan</option>
+                    <option value="Jersey">Jersey</option>
+                    <option value="Jordan">Jordan</option>
+                    <option value="Kazakhstan">Kazakhstan</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="Kiribati">Kiribati</option>
+                    <option value="Kuwait">Kuwait</option>
+                    <option value="Kyrgyzstan">Kyrgyzstan</option>
+                    <option value="Laos">Laos</option>
+                    <option value="Latvia">Latvia</option>
+                    <option value="Lebanon">Lebanon</option>
+                    <option value="Lesotho">Lesotho</option>
+                    <option value="Liberia">Liberia</option>
+                    <option value="Libya">Libya</option>
+                    <option value="Liechtenstein">Liechtenstein</option>
+                    <option value="Lithuania">Lithuania</option>
+                    <option value="Luxembourg">Luxembourg</option>
+                    <option value="Macao S.A.R., China">Macao S.A.R., China</option>
+                    <option value="Macedonia">Macedonia</option>
+                    <option value="Madagascar">Madagascar</option>
+                    <option value="Malawi">Malawi</option>
+                    <option value="Malaysia">Malaysia</option>
+                    <option value="Maldives">Maldives</option>
+                    <option value="Mali">Mali</option>
+                    <option value="Malta">Malta</option>
+                    <option value="Marshall Islands">Marshall Islands</option>
+                    <option value="Martinique">Martinique</option>
+                    <option value="Mauritania">Mauritania</option>
+                    <option value="Mauritius">Mauritius</option>
+                    <option value="Mayotte">Mayotte</option>
+                    <option value="Mexico">Mexico</option>
+                    <option value="Micronesia">Micronesia</option>
+                    <option value="Moldova">Moldova</option>
+                    <option value="Monaco">Monaco</option>
+                    <option value="Mongolia">Mongolia</option>
+                    <option value="Montenegro">Montenegro</option>
+                    <option value="Montserrat">Montserrat</option>
+                    <option value="Morocco">Morocco</option>
+                    <option value="Mozambique">Mozambique</option>
+                    <option value="Myanmar">Myanmar</option>
+                    <option value="Namibia">Namibia</option>
+                    <option value="Nauru">Nauru</option>
+                    <option value="Nepal">Nepal</option>
+                    <option value="Netherlands">Netherlands</option>
+                    <option value="New Caledonia">New Caledonia</option>
+                    <option value="New Zealand">New Zealand</option>
+                    <option value="Nicaragua">Nicaragua</option>
+                    <option value="Niger">Niger</option>
+                    <option value="Nigeria">Nigeria</option>
+                    <option value="Niue">Niue</option>
+                    <option value="Norfolk Island">Norfolk Island</option>
+                    <option value="North Korea">North Korea</option>
+                    <option value="Northern Mariana Islands">Northern Mariana Islands</option>
+                    <option value="Norway">Norway</option>
+                    <option value="Oman">Oman</option>
+                    <option value="Pakistan">Pakistan</option>
+                    <option value="Palau">Palau</option>
+                    <option value="Palestinian Territory">Palestinian Territory</option>
+                    <option value="Panama">Panama</option>
+                    <option value="Papua New Guinea">Papua New Guinea</option>
+                    <option value="Paraguay">Paraguay</option>
+                    <option value="Peru">Peru</option>
+                    <option value="Philippines">Philippines</option>
+                    <option value="Pitcairn">Pitcairn</option>
+                    <option value="Poland">Poland</option>
+                    <option value="Portugal">Portugal</option>
+                    <option value="Puerto Rico">Puerto Rico</option>
+                    <option value="Qatar">Qatar</option>
+                    <option value="Romania">Romania</option>
+                    <option value="Russia">Russia</option>
+                    <option value="Rwanda">Rwanda</option>
+                    <option value="R&eacute;union">R&eacute;union</option>
+                    <option value="Saint Barth&eacute;lemy">Saint Barth&eacute;lemy</option>
+                    <option value="Saint Helena">Saint Helena</option>
+                    <option value="Saint Kitts and Nevis">Saint Kitts and Nevis</option>
+                    <option value="Saint Lucia">Saint Lucia</option>
+                    <option value="Saint Pierre and Miquelon">Saint Pierre and Miquelon</option>
+                    <option value="Saint Vincent and the Grenadines">Saint Vincent and the Grenadines</option>
+                    <option value="Samoa">Samoa</option>
+                    <option value="San Marino">San Marino</option>
+                    <option value="Sao Tome and Principe">Sao Tome and Principe</option>
+                    <option value="Saudi Arabia">Saudi Arabia</option>
+                    <option value="Senegal">Senegal</option>
+                    <option value="Serbia">Serbia</option>
+                    <option value="Seychelles">Seychelles</option>
+                    <option value="Sierra Leone">Sierra Leone</option>
+                    <option value="Singapore">Singapore</option>
+                    <option value="Slovakia">Slovakia</option>
+                    <option value="Slovenia">Slovenia</option>
+                    <option value="Solomon Islands">Solomon Islands</option>
+                    <option value="Somalia">Somalia</option>
+                    <option value="South Africa">South Africa</option>
+                    <option value="South Korea">South Korea</option>
+                    <option value="South Sudan">South Sudan</option>
+                    <option value="Spain">Spain</option>
+                    <option value="Sri Lanka">Sri Lanka</option>
+                    <option value="Sudan">Sudan</option>
+                    <option value="Suriname">Suriname</option>
+                    <option value="Svalbard and Jan Mayen">Svalbard and Jan Mayen</option>
+                    <option value="Swaziland">Swaziland</option>
+                    <option value="Sweden">Sweden</option>
+                    <option value="Switzerland">Switzerland</option>
+                    <option value="Syria">Syria</option>
+                    <option value="Taiwan China">Taiwan China</option>
+                    <option value="Tajikistan">Tajikistan</option>
+                    <option value="Tanzania">Tanzania</option>
+                    <option value="Thailand">Thailand</option>
+                    <option value="Timor-Leste">Timor-Leste</option>
+                    <option value="Togo">Togo</option>
+                    <option value="Tokelau">Tokelau</option>
+                    <option value="Tonga">Tonga</option>
+                    <option value="Trinidad and Tobago">Trinidad and Tobago</option>
+                    <option value="Tunisia">Tunisia</option>
+                    <option value="Turkey">Turkey</option>
+                    <option value="Turkmenistan">Turkmenistan</option>
+                    <option value="Turks and Caicos Islands">Turks and Caicos Islands</option>
+                    <option value="Tuvalu">Tuvalu</option>
+                    <option value="U.S. Virgin Islands">U.S. Virgin Islands</option>
+                    <option value="Uganda">Uganda</option>
+                    <option value="Ukraine">Ukraine</option>
+                    <option value="United Arab Emirates">United Arab Emirates</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="United States Minor Outlying Islands">United States Minor Outlying Islands</option>
+                    <option value="Uruguay">Uruguay</option>
+                    <option value="Uzbekistan">Uzbekistan</option>
+                    <option value="Vanuatu">Vanuatu</option>
+                    <option value="Vatican">Vatican</option>
+                    <option value="Venezuela">Venezuela</option>
+                    <option value="Viet Nam">Viet Nam</option>
+                    <option value="Wallis and Futuna">Wallis and Futuna</option>
+                    <option value="Western Sahara">Western Sahara</option>
+                    <option value="Yemen">Yemen</option>
+                    <option value="Zambia">Zambia</option>
+                    <option value="Zimbabwe">Zimbabwe</option>
+
+                </select>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* Email</label>
+                <input type="email" class="form-control common-contact-input p-2 border-1" name="data[email]" placeholder="* Email" required>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* Company</label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[company]" placeholder="* Company" required>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">Phone</label>
+                <input type="text" class="form-control common-contact-input p-2 border-1" name="data[phone]" placeholder="Phone">
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="input-box">
+                <label class="input-label">* Enquiry Type</label>
+                <select class="form-select common-contact-input p-2 border-1" name="data[enquiryType]" required>
+                <option value="" disabled selected>* Enquiry Type</option>
+                <option value="Product and Service Enquiry">Product and Service Enquiry</option>
+                <option value="Sustainability Info">Sustainability Info</option>
+                <option value="Employment Opportunity">Employment Opportunity</option>
+                <option value="Media Enquiry">Media Enquiry</option>
+                <option value="Investor and Analyst Enquiry">Investor and Analyst Enquiry</option>
+                </select>
+            </div>
+            </div>
+            <div class="col-12">
+            <div class="input-box">
+                <label class="input-label">* Message</label>
+                <textarea class="form-control common-contact-input common-contact-textarea p-2 border-1" name="data[message]" rows="5" placeholder="* Message" required></textarea>
+            </div>
+            </div>
+            <div class="col-12 text-center text-lg-end pt-1">
+            <button type="submit" class="btn common-contact-submit">Submit</button>
+            </div>
+        </div>
+        </form>
+    </div>
+    </div>
+</div>                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        var floatbarContact = document.getElementById('floatbar-contact');
+        floatbarContact.addEventListener('shown.bs.modal', function () {
+            floatbarContact.querySelector('.btn-close').focus();
+        });
+    </script>
+
+            <script>
+        (function () {
+            var panel = document.getElementById('floatbar-whatsapp');
+            var cell = panel.parentElement;
+            var toggle = cell.querySelector('.floatbar__btn');
+            var close = cell.querySelector('.floatbar__close');
+
+            function setOpen(open) {
+                panel.hidden = !open;
+                toggle.setAttribute('aria-expanded', String(open));
+            }
+
+            toggle.addEventListener('click', function () {
+                setOpen(panel.hidden);
+            });
+            close.addEventListener('click', function () {
+                setOpen(false);
+                toggle.focus();
+            });
+            document.addEventListener('click', function (event) {
+                if (!panel.hidden && !cell.contains(event.target)) {
+                    setOpen(false);
+                }
+            });
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && !panel.hidden) {
+                    var returnFocus = cell.contains(document.activeElement);
+                    setOpen(false);
+                    if (returnFocus) {
+                        toggle.focus();
+                    }
+                }
+            });
+        })();
+        </script>
+    
+    <script src="/assets-admin/js/jquery-3.7.1.min.js"></script>
+    <script defer src="/assets-admin/lib/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="/assets-admin/js/app.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+    
+    <script>
+    // &#28378;&#21160;&#26102;&#28155;&#21152;&#27611;&#29627;&#29827;&#25928;&#26524;
+    (function() {
+        var header = document.querySelector('.site-header-sticky');
+        if (!header) return;
+        
+        var scrollThreshold = 50;
+        
+        function handleScroll() {
+            var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > scrollThreshold) {
+                header.classList.add('is-scrolled');
+            } else {
+                header.classList.remove('is-scrolled');
+            }
+        }
+        
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll(); // &#21021;&#22987;&#21270;&#26816;&#26597;
+    })();
+
+    // &#35774;&#32622;&#23548;&#33322;&#27963;&#21160;&#29366;&#24577;
+    function setNavActive(nav_name) {
+        if (!nav_name) return;
+        
+        // &#35268;&#33539;&#21270;&#23548;&#33322;&#21517;&#31216;&#65288;&#21435;&#38500;&#39318;&#23614;&#31354;&#30333;&#23383;&#31526;&#24182;&#36716;&#20026;&#23567;&#20889;&#65289;
+        var normalizedName = nav_name.trim().toLowerCase();
+        
+        // &#33719;&#21462;&#25152;&#26377;&#19968;&#32423;&#23548;&#33322;&#38142;&#25509;
+        var navLinks = document.querySelectorAll('.navbar-nav > .nav-item > .nav-link');
+        
+        navLinks.forEach(function(link) {
+            // &#33719;&#21462;&#38142;&#25509;&#25991;&#26412;&#24182;&#35268;&#33539;&#21270;&#65288;&#21435;&#38500;&#31354;&#30333;&#23383;&#31526;&#65289;
+            var linkText = link.textContent.trim().toLowerCase();
+            
+            // &#31227;&#38500;&#25152;&#26377;&#23548;&#33322;&#39033;&#30340; active &#31867;
+            link.classList.remove('active');
+            
+            // &#22914;&#26524;&#21305;&#37197;&#21017;&#28155;&#21152; active &#31867;
+            if (linkText === normalizedName) {
+                link.classList.add('active');
+            }
+        });
+    }
+
+    // &#33258;&#21160;&#35774;&#32622;&#23548;&#33322;&#27963;&#21160;&#29366;&#24577;&#65288;&#26816;&#26597;&#20840;&#23616;&#21464;&#37327;&#65289;
+    if (navActive) {
+        setNavActive(navActive);
+    }
+    </script>
+
+</body>
+</html>

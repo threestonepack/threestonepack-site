@@ -1,0 +1,671 @@
+/* ============================================================
+   Sustainability —— 使用 main.css tokens
+   ============================================================ */
+.contact-box{
+    border-top: 1rem solid var(--brand-primary);
+    border-radius: var(--radius-xl);
+    background-color: #E6E6E6;
+    padding: var(--space-12) var(--space-12);
+}
+
+@media (max-width: 991.98px) {
+    .contact-box { padding: var(--space-8) var(--space-6); }
+}
+@media (max-width: 575.98px) {
+    .contact-box { padding: var(--space-6) var(--space-4); }
+}
+
+.card { border-top-left-radius: var(--radius-2xl) !important; }
+
+.card-title { font-weight: var(--fw-bold); font-size: 20px;}
+
+.card-link {
+    display: inline-block;
+    padding: 8px 26px;
+    border-radius: var(--radius-pill);
+    background: var(--color-surface) !important;
+    color: var(--brand-primary) !important;
+    font-weight: var(--fw-bold);
+    text-decoration: none;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+.card-link:hover {
+    background: var(--brand-primary) !important;
+    color: var(--color-text-inverse) !important;
+}
+
+/* —— Hero —— */
+.sustainability-hero-media {
+    overflow: hidden;
+    background: var(--color-bg-muted);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+.sustainability-hero-media img { display: block; }
+
+.sustainability-page-title {
+    margin: 0 0 var(--space-3);
+    color: var(--brand-primary);
+    font-size: var(--fs-display);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+
+.sustainability-section-title {
+    margin: 0 0 var(--space-5);
+    color: var(--brand-primary);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    letter-spacing: -0.015em;
+}
+
+.sustainability-text {
+    margin: 0 0 var(--space-4);
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.sustainability-content {
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.sustainability-content h2 {
+    margin: var(--space-8) 0 var(--space-4);
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    color: var(--brand-primary);
+}
+.sustainability-content h3 {
+    margin: var(--space-7) 0 var(--space-4);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    color: var(--brand-primary);
+}
+.sustainability-content h4 {
+    margin: var(--space-6) 0 var(--space-3);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    line-height: 1.35;
+    color: var(--brand-primary);
+    
+}
+
+.sustainability-content h5 {
+    margin: var(--space-5) 0 var(--space-3);
+    font-size: var(--fs-base);
+    font-weight: var(--fw-bold);
+    line-height: 1.4;
+    color: var(--brand-primary);
+}
+.sustainability-content h6 {
+    margin: var(--space-4) 0 var(--space-2);
+    font-size: var(--fs-base);
+    font-weight: var(--fw-bold);
+    line-height: 1.45;
+    color: var(--brand-primary);
+}
+
+.sustainability-content p {
+    margin: 0 0 var(--space-4);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.sustainability-content h2:first-child,
+.sustainability-content h3:first-child,
+.sustainability-content h4:first-child,
+.sustainability-content h5:first-child,
+.sustainability-content h6:first-child { margin-top: 0; }
+
+.sustainability-content p:last-child { margin-bottom: 0; }
+
+/* —— Sections —— */
+.sustainability-section,
+.sustainability-section-box {
+    padding: var(--section-py) 0;
+    background: var(--color-bg);
+}
+
+.sustainability-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-10);
+}
+
+.sustainability-card {
+    position: relative;
+    margin: 0;
+    padding: var(--space-12) var(--space-12);
+    color: var(--color-text-heading);
+    border-radius: var(--radius-xl);
+    background: var(--color-bg-muted);
+}
+
+.sustainability-section-box:nth-child(odd) .sustainability-card {
+    background: var(--color-bg-soft);
+    border-top-left-radius: var(--radius-2xl) !important;
+}
+
+.sustainability-section-box:nth-child(odd) .sustainability-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 5rem;
+    aspect-ratio: 1 / 1;
+    border: 15px solid var(--brand-primary);
+    border-radius: var(--radius-pill);
+    background: transparent;
+    transform: translate3D(-50%, -50%, 0);
+}
+
+.sustainability-section-box:nth-child(odd) .sustainability-card::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 15px;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(
+        to right,
+        var(--brand-primary) 0,
+        var(--brand-primary) 50%,
+        transparent 50%,
+        transparent 100%
+    );
+    transform: translate3D(-50%, -50%, 0);
+}
+
+.sustainability-card-content { padding: 0; }
+
+.sustainability-card:nth-child(even) .sustainability-card-content { margin-right: auto; }
+.sustainability-card:nth-child(odd) .sustainability-card-content { margin-left: auto; }
+
+.sustainability-card-image {
+    position: relative;
+    display: block;
+    max-width: 470px;
+    max-height: 250px;
+    margin: 0 auto;
+    border-top-left-radius: var(--radius-2xl) !important;
+    overflow: hidden;
+    background: var(--color-bg-muted);
+    box-shadow: var(--shadow-md);
+}
+
+.sustainability-card-image img {
+    display: block;
+    width: 100%; height: 100%;
+    object-fit: cover;
+}
+
+.sustainability-card-title {
+    margin: 0 0 var(--space-3);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    letter-spacing: -0.015em;
+}
+
+.sustainability-card-text {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.sustainability-card-icons {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+}
+
+.sustainability-card-icons .card-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-1);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-xs);
+    transition: transform var(--transition-base),
+                box-shadow var(--transition-base),
+                border-color var(--transition-base);
+}
+.sustainability-card-icons .card-icon:hover {
+    transform: translateY(-3px);
+    border-color: transparent;
+    box-shadow: var(--shadow-md);
+}
+
+/* —— 悬浮提示气泡(data-tip):即时显示,替代原生 title 的迟钝提示 —— */
+.sustainability-card-icons .card-icon { position: relative; }
+
+.sustainability-card-icons .card-icon[data-tip]::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    z-index: 5;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    background: rgba(15, 23, 42, 0.92);
+    color: var(--color-text-inverse);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-semibold);
+    letter-spacing: 0.04em;
+    line-height: 1.4;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateX(-50%) translateY(4px);
+    pointer-events: none;
+    transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+/* 小箭头 */
+.sustainability-card-icons .card-icon[data-tip]::before {
+    content: '';
+    position: absolute;
+    bottom: calc(100% + 4px);
+    left: 50%;
+    z-index: 5;
+    border: 6px solid transparent;
+    border-top-color: rgba(15, 23, 42, 0.92);
+    border-bottom: 0;
+    opacity: 0;
+    transform: translateX(-50%) translateY(4px);
+    pointer-events: none;
+    transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+.sustainability-card-icons .card-icon[data-tip]:hover::after,
+.sustainability-card-icons .card-icon[data-tip]:hover::before {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.sustainability-card-icons .card-icon img,
+.sustainability-card-icon {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.sustainability-card-icons .card-icon h4 {
+    margin: 0;
+    color: var(--brand-primary);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    text-align: center;
+    letter-spacing: 0.01em;
+}
+
+/* 含标题的 icon-grid：2 列，横排（icon 左 + 文字右） */
+.sustainability-card-icons:has(h4) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+.sustainability-card-icons.column-3{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.sustainability-card-icons .card-icon:has(h4) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-5);
+}
+.sustainability-card-icons .card-icon:has(h4) img {
+    flex: 0 0 auto;
+    max-width: 68px;
+    margin: 0;
+}
+.sustainability-card-icons .card-icon:has(h4) h4 {
+    flex: 1 1 auto;
+    font-size: var(--fs-base);
+    text-align: left;
+}
+
+/* —— Contact CTA —— */
+.sustainability-contact-contact-box {
+    margin: 0;
+    padding: var(--space-12) var(--space-10);
+    border-top: 4px solid var(--brand-primary);
+    border-radius: var(--radius-xl);
+    background: var(--color-bg-muted);
+    box-shadow: var(--shadow-md);
+}
+
+.sustainability-contact-contact-title {
+    margin: 0 0 var(--space-7);
+    color: var(--brand-primary);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    letter-spacing: -0.015em;
+}
+
+.sustainability-contact-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    min-width: 148px;
+    padding: 12px 26px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: var(--gradient-brand);
+    color: var(--color-text-inverse);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    line-height: 1;
+    text-decoration: none;
+    box-shadow: var(--shadow-brand);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+.sustainability-contact-contact-btn:hover {
+    color: var(--color-text-inverse);
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow: 0 16px 32px rgba(0, 48, 135, 0.3);
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 991.98px) {
+    .sustainability-card-icons { grid-template-columns: repeat(3, 1fr); }
+    .sustainability-card-icons:has(h4),.sustainability-card-icons.column-3{
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .sustainability-list { gap: var(--space-7); }
+
+    .sustainability-card,
+    .sustainability-card:nth-child(even) {
+        padding: var(--space-7) var(--space-6);
+    }
+
+    .sustainability-card:nth-child(odd)::before,
+    .sustainability-card:nth-child(odd)::after { display: none; }
+
+    .sustainability-card-content,
+    .sustainability-card:nth-child(odd) .sustainability-card-content,
+    .sustainability-card:nth-child(even) .sustainability-card-content {
+        max-width: none;
+        margin: 0;
+    }
+
+    .sustainability-card-image { max-width: none; max-height: 280px; }
+
+    .sustainability-card-title { font-size: var(--fs-xl); margin-bottom: var(--space-3); }
+    .sustainability-card-text { font-size: var(--fs-sm); line-height: var(--lh-relaxed); }
+
+    .sustainability-page-title { font-size: var(--fs-3xl); }
+    .sustainability-section-title { font-size: var(--fs-xl); }
+    .sustainability-contact-contact-title { font-size: var(--fs-2xl); }
+    .sustainability-contact-contact-box { padding: var(--space-8) var(--space-6); }
+}
+
+@media (max-width: 575.98px) {
+    .sustainability-card-icons {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-2);
+    }
+    .sustainability-card-icons:has(h4),.sustainability-card-icons.column-3{
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .sustainability-card-icon { max-width: 64px; }
+
+    .sustainability-section-box { padding-bottom: var(--space-10); }
+
+    .sustainability-list { gap: var(--space-5); }
+
+    .sustainability-card,
+    .sustainability-card:nth-child(even) {
+        padding: var(--space-5) var(--space-4);
+    }
+
+    .sustainability-card-title { font-size: var(--fs-lg); }
+    .sustainability-card-text { font-size: var(--fs-sm); line-height: 1.65; }
+
+    .sustainability-page-title { font-size: var(--fs-xl); }
+    .sustainability-section-title { font-size: var(--fs-lg); }
+    .sustainability-text { font-size: var(--fs-sm); line-height: 1.75; }
+
+    .sustainability-contact-contact-box { padding: var(--space-6) var(--space-5); }
+    .sustainability-contact-contact-title { font-size: var(--fs-xl); }
+}
+
+/* ============================================================
+   Sustainability Development Roadmap
+   —— 自包含,不依赖 about.css;类名统一 .s-journey-*
+   ============================================================ */
+.s-journey-section {
+    padding: var(--section-py) 0;
+    background: var(--color-bg);
+    overflow: hidden;
+}
+
+/* 标题区:叠在 SVG 画布上层,置于左上角 */
+.s-journey-section .s-journey-header {
+    
+    text-align: left;
+}
+.s-journey-heading {
+    margin: 0 0 var(--space-6);
+    color: var(--brand-primary);
+    font-size: var(--fs-display);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+.s-journey-lead {
+    margin-top: var(--space-2);
+    color: var(--color-text-heading);
+}
+
+/* 画布:曲线与节点的定位基准 */
+.s-journey-canvas {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1140 / 420;
+    min-height: 300px;
+}
+
+/* 分段曲线:多段 path 共用尺寸属性,颜色由内联 stroke 提供(浅→深) */
+.s-journey-curve { position: absolute; inset: 0; }
+.s-journey-curve svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible;
+}
+.s-journey-curve path.curve-line {
+    fill: none;
+    stroke-width: 12;
+    stroke-dasharray: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+/* 末端箭头:同一 SVG 内,与末段曲线同色衔接 */
+.s-journey-curve polygon.curve-arrow {
+    stroke-width: 0;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+
+.s-journey-points {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* 节点锚点:--x/--y 为曲线上坐标 */
+.s-journey-point {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: calc(100% / 8);
+}
+/* 节点圆点(叠在曲线上) */
+.s-journey-point::before {
+    content: '';
+    position: absolute;
+    left: 46%;
+    top: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2.5px solid var(--brand-success);
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+.s-journey-point::after {
+    content: '';
+    position: absolute;
+    left: 46%;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--brand-success);
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+/* 标记:节点与文字之间的绿色垂直虚线(替代原 pin/flag 图标) */
+.s-journey-marker {
+    position: absolute;
+    left: 46%;
+    width: 2px;
+    height: 50px;
+    transform: translateX(-50%);
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--brand-success) 0 4px,
+        transparent 4px 8px
+    );
+    pointer-events: none;
+}
+/* 内容在上:虚线从节点向上延伸(避开圆点 7px) */
+.s-journey-point:has(.s-journey-content--above) .s-journey-marker {
+    bottom: 7px;
+    top: auto;
+}
+/* 内容在下:虚线从节点向下延伸(避开圆点 7px) */
+.s-journey-point:has(.s-journey-content--below) .s-journey-marker {
+    top: 7px;
+}
+
+/* 文字块:above 在节点上方,below 在节点下方(留出虚线空间) */
+.s-journey-content { 
+    position: absolute; 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+.s-journey-content--above { left: -6px; bottom: 65px; }
+.s-journey-content--below { left: -6px; top: 65px; }
+
+.s-journey-head {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+    margin: 0 0 var(--space-2);
+    white-space: nowrap;
+    flex-direction: column;
+}
+.s-journey-year {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--brand-success);
+}
+.s-journey-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--brand-success);
+}
+.s-journey-text {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--fs-sm);
+    line-height: 1.55;
+}
+
+.s-journey-text b{
+  color: var(--brand-success);
+  font-size: 130%;
+  font-weight: 700;
+}
+
+/* 平板及以下:曲线布局放不下,退化为普通栅格 */
+@media (max-width: 991.98px) {
+    .s-journey-canvas { aspect-ratio: auto; min-height: 0; }
+    .s-journey-section .s-journey-header { position: static; margin-bottom: var(--space-6); }
+    .s-journey-curve { display: none; }
+    .s-journey-points {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: var(--space-6);
+    }
+    .s-journey-point { position: static; width: 100%;}
+    .s-journey-point::before,.s-journey-point::after { display: none; }
+    .s-journey-marker { display: none; }
+    .s-journey-content { position: static; width: auto; }
+    .s-journey-head { white-space: normal; }
+}
+
+/* —— Sustainability Report carousel —— */
+.sustainability-report-carousel {
+    margin-top: var(--space-5);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    background: var(--color-bg-muted);
+}
+.sustainability-report-carousel .carousel-inner,
+.sustainability-report-carousel .carousel-item { height: 100%; }
+.sustainability-report-carousel .carousel-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.sustainability-report-carousel .carousel-control-prev,
+.sustainability-report-carousel .carousel-control-next {
+    width: 15%;
+    opacity: 0.85;
+}
+.sustainability-report-carousel .carousel-control-prev-icon,
+.sustainability-report-carousel .carousel-control-next-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: var(--radius-pill);
+    background-color: rgba(15, 23, 42, 0.4);
+    background-size: 45% 45%;
+    transition: background var(--transition-fast);
+}
+.sustainability-report-carousel .carousel-control-prev:hover .carousel-control-prev-icon,
+.sustainability-report-carousel .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--brand-primary);
+}
+

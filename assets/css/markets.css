@@ -1,0 +1,231 @@
+/* ============================================================
+   Markets List —— 使用 main.css tokens
+   ============================================================ */
+
+.markets-section {
+    padding: var(--section-py) 0;
+    background: var(--color-bg);
+}
+
+.markets-title {
+    color: var(--brand-primary);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    letter-spacing: -0.015em;
+}
+
+.market-card { color: var(--color-text-heading); }
+
+.markets-list {
+    display: flex;
+    flex-direction: column;
+    /* gap: var(--space-10); */
+    gap: var(--section-py);
+}
+
+.market-card {
+    height: 360px;
+    position: relative;
+    margin: 0;
+    padding: var(--space-12) var(--space-12);
+    border-radius: var(--radius-xl);
+}
+
+.market-card:nth-child(odd) {
+    background: var(--color-bg-soft);
+    border-top-left-radius: var(--radius-2xl) !important;
+}
+
+.market-card:nth-child(odd)::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 5rem;
+    aspect-ratio: 1 / 1;
+    border: 15px solid var(--brand-primary);
+    border-radius: var(--radius-pill);
+    background: transparent;
+    transform: translate3D(-50%, -50%, 0);
+}
+
+.market-card:nth-child(odd)::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 15px;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(
+        to right,
+        var(--brand-primary) 0,
+        var(--brand-primary) 50%,
+        transparent 50%,
+        transparent 100%
+    );
+    transform: translate3D(-50%, -50%, 0);
+}
+
+.market-card:nth-child(even) {
+    flex-direction: row-reverse;
+    padding: var(--space-5) var(--space-10) var(--space-3);
+    background: var(--color-bg-muted);
+    border-bottom-right-radius: var(--radius-2xl);
+}
+
+.market-card-content {
+    max-width: 420px;
+    padding: 0;
+}
+
+.market-card:nth-child(even) .market-card-content { margin-right: auto; }
+.market-card:nth-child(odd) .market-card-content { margin-left: auto; }
+
+.market-card-image {
+    position: relative;
+    display: block;
+    max-height: 250px;
+    margin: 0 auto;
+    border-radius: var(--radius-lg) !important;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+/* 桌面端:图片用负外边距突破卡片上下 padding,显示更高
+   奇数卡 padding 48px,负 32px 后距卡片边缘仍留 16px;
+   偶数卡 padding 本来就小(20/12px),328px 恰好填满,无需负边距 */
+@media (min-width: 992px) {
+    .market-card-image {
+        max-height: 328px;
+        margin-top: calc(-1 * var(--space-8));
+        margin-bottom: calc(-1 * var(--space-8));
+    }
+    .market-card:nth-child(even) .market-card-image {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+}
+
+.market-card-image > img {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    display: block;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+.market-card:hover .market-card-image > img { transform: scale(1.04); }
+
+.market-card-image > img + img { opacity: 0; pointer-events: none; }
+
+.market-card-image .market-card-track {
+    display: flex;
+    width: 100%; height: 100%;
+    transition: transform 0.8s ease;
+}
+.market-card-image .market-card-slide {
+    flex: 0 0 100%;
+    width: 100%; height: 100%;
+}
+.market-card-image .market-card-slide img {
+    display: block;
+    width: 100%; height: 100%;
+    object-fit: cover;
+}
+
+.market-card-title {
+    margin: 0 0 var(--space-3);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    letter-spacing: -0.015em;
+}
+.market-card-title a {
+    color: var(--brand-primary);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+.market-card-title a:hover { color: var(--brand-primary-hover); }
+
+.market-card-text {
+    margin: 0;
+    color: var(--color-text);
+    max-width: 420px;
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+    text-overflow: -o-ellipsis-lastline;
+	overflow: hidden;
+	text-overflow: hidden;
+	display: -webkit-box;
+	-webkit-line-clamp:3;
+	-webkit-box-orient:vertical;
+}
+
+.market-card-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-width: 130px;
+    margin-top: var(--space-6);
+    padding: 10px 22px;
+    border-radius: var(--radius-pill);
+    background: var(--gradient-brand);
+    color: var(--color-text-inverse);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    line-height: 1;
+    text-decoration: none;
+    box-shadow: var(--shadow-brand);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+.market-card-more:hover {
+    color: var(--color-text-inverse);
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow: 0 16px 32px rgba(0, 48, 135, 0.3);
+}
+
+.market-card-more i { font-size: 0.75rem; }
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 991.98px) {
+    .markets-list { gap: var(--space-7); }
+
+    .market-card,
+    .market-card:nth-child(even) { padding: var(--space-7) var(--space-6); }
+
+    .market-card:nth-child(odd)::before,
+    .market-card:nth-child(odd)::after { display: none; }
+
+    .market-card:nth-child(even) { flex-direction: row; }
+
+    .market-card-image { max-width: none; max-height: 280px; }
+
+    .market-card-title { font-size: var(--fs-xl); margin-bottom: var(--space-3); }
+    .market-card-text { font-size: var(--fs-sm); line-height: var(--lh-relaxed); }
+    .market-card-more { margin-top: var(--space-5); }
+}
+
+@media (max-width: 575.98px) {
+    .markets-title { font-size: var(--fs-xl); }
+
+    .markets-list { gap: var(--space-5); }
+
+    .market-card,
+    .market-card:nth-child(even) { padding: var(--space-5) var(--space-4); }
+
+    .market-card-title { font-size: var(--fs-lg); }
+    .market-card-text { font-size: var(--fs-sm); line-height: 1.65; }
+
+    .market-card-more {
+        gap: var(--space-2);
+        min-width: 110px;
+        margin-top: var(--space-4);
+        padding: 8px 16px;
+        font-size: var(--fs-xs);
+    }
+}

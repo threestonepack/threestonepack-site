@@ -1,0 +1,156 @@
+/* ============================================================
+   Contact Us —— 使用 main.css tokens
+   ============================================================ */
+
+.contact-us-section {
+    padding: var(--section-py) 0;
+    background:
+        linear-gradient(135deg, var(--color-brand-soft) 0, var(--color-brand-soft) 18%, transparent 18%, transparent 100%),
+        var(--color-bg-soft);
+}
+
+.contact-us-panel { padding: 0; }
+
+.contact-us-head {
+    max-width: 760px;
+    margin: 0 auto var(--space-10);
+    text-align: center;
+}
+
+.contact-us-title {
+    margin: 0 0 var(--space-4);
+    color: var(--brand-primary);
+    font-size: var(--fs-display);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+
+.contact-us-text {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.contact-us-card {
+    height: 100%;
+    padding: var(--space-8) var(--space-6) var(--space-7);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    transition: transform var(--transition-base),
+                box-shadow var(--transition-base),
+                border-color var(--transition-base);
+}
+.contact-us-card:hover {
+    transform: translateY(-4px);
+    border-color: transparent;
+    box-shadow: var(--shadow-lg);
+}
+
+.contact-us-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: var(--space-5);
+    border-radius: var(--radius-pill);
+    background: var(--color-brand-soft);
+    color: var(--brand-primary);
+    font-size: 1.8rem;
+    transition: background var(--transition-base), color var(--transition-base), transform var(--transition-base);
+}
+.contact-us-card:hover .contact-us-icon {
+    background: var(--gradient-brand);
+    color: var(--color-text-inverse);
+    transform: scale(1.06);
+    box-shadow: var(--shadow-brand);
+}
+
+.contact-us-card-title {
+    margin: 0 0 var(--space-4);
+    color: var(--brand-primary);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+}
+
+.contact-us-card-body {
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+.contact-us-card-body p { margin: 0; }
+
+.contact-us-card-body p + p,
+.contact-us-card-body a + a { margin-top: var(--space-2); }
+
+.contact-us-card-body a {
+    display: inline-block;
+    color: var(--color-link);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.contact-us-card-body a:hover,
+.contact-us-card-body a:focus-visible { color: var(--color-link-hover); }
+
+.contact-us-phone-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* —— Contact Form —— */
+.contact-form-panel {
+    margin: 0;
+    padding: var(--space-12) var(--space-10);
+    border-top: 4px solid var(--brand-primary);
+    border-radius: var(--radius-xl);
+    background: var(--color-bg-muted);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-form-title {
+    margin: 0 0 var(--space-5);
+    color: var(--brand-primary);
+    font-size: var(--fs-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-snug);
+    letter-spacing: -0.015em;
+}
+
+.contact-form-text {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--fs-base);
+    line-height: var(--lh-loose);
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 991.98px) {
+    .contact-us-title { font-size: var(--fs-3xl); }
+
+    .contact-form-panel { padding: var(--space-8) var(--space-6); }
+    .contact-form-title { font-size: var(--fs-2xl); }
+}
+
+@media (max-width: 575.98px) {
+    .contact-us-head { margin-bottom: var(--space-6); }
+    .contact-us-title { font-size: var(--fs-2xl); }
+    .contact-us-text { font-size: var(--fs-sm); line-height: 1.8; }
+
+    .contact-us-card { padding: var(--space-6) var(--space-5) var(--space-5); }
+    .contact-us-card-title { font-size: var(--fs-base); }
+
+    .contact-form-panel { padding: var(--space-6) var(--space-5); }
+    .contact-form-title { font-size: var(--fs-xl); }
+    .contact-form-text { font-size: var(--fs-sm); line-height: 1.8; }
+}
