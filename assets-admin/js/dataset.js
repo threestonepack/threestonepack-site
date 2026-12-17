@@ -89,9 +89,17 @@
         form.dataset.submitting = '1';
         if (button) button.disabled = true;
         try {
-            if (form.dataset.captchaNeed === undefined) {
+            if (form.dataset.captchaNeed === undefined || form.querySelector('input[type="file"]')) {
                 const result = await request(endpoint('apis/dataset/captcha_need?id=' + encodeURIComponent(id)));
                 form.dataset.captchaNeed = String(result.data.need);
+                const files = Array.from(form.querySelectorAll('input[type="file"]:not(:disabled)'))
+                    .flatMap(input => Array.from(input.files || []));
+                if (files.length && Number(result.data.attachment_limit) <= 0) throw new Error(YFLPS['此数据集禁止上传附件']);
+                if (files.length > Number(result.data.attachment_limit)) throw new Error(YFLPS['附件数量超过数据集允许的上限']);
+                const extensions = result.data.attachment_extensions || [];
+                if (files.some(file => !extensions.includes(file.name.split('.').pop().toLowerCase()))) {
+                    throw new Error(YFLPS['附件类型不在系统允许的文件类型中']);
+                }
             }
             if (form.dataset.captchaNeed === '1' && (!field(form, 'captcha_code').value || !field(form, 'captcha_challenge').value)) {
                 showCaptchaModal(form, id);
@@ -100,7 +108,11 @@
             // Preserve language-prefixed paths/query parameters, replace only the configured local origin.
             const submit = new URL(endpoint(url.pathname.replace(/^\/+/, '')));
             submit.search = url.search;
-            const result = await request(submit.href, {method:'POST', body:new FormData(form)});
+            const payload = new FormData(form);
+            // PHP may truncate uploads exceeding max_file_uploads. Detect this instead of silently losing files.
+            const count = Array.from(payload.values()).filter(value => value instanceof File && value.name !== '').length;
+            payload.set('attachment_count', String(count));
+            const result = await request(submit.href, {method:'POST', body:payload});
             alert(result.message);
             form.reset();
             delete form.dataset.captchaNeed;
