@@ -264,7 +264,7 @@ const YFLPS = new Proxy({}, {
         }
     </style>
     <script>let navActive = ''; </script>
-    <script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","name":"Breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.threestonepack.com\/"},{"@type":"ListItem","position":2,"name":"Packaging News &amp; Industry Updates | Threestone"}]},{"@type":"ItemList","name":"Packaging News &amp; Industry Updates | Threestone","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/resealable-pouches-hot-fill-frozen-dry-guide","headline":"Can Resealable Pouches Handle Hot-Fill, Frozen & Dry Foods? A Complete Guide","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/fa\/e6\/9e\/52\/9d07c05977517fb8\/article 4.png"}},{"@type":"ListItem","position":2,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/printed-rollstock-vs-pre-made-pouches-guide","headline":"Printed Rollstock vs. Pre-Made Pouches: How to Choose the Right Flexible Packaging for Your Business","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/da\/f4\/a0\/d2\/bbf3bc56b0fba591\/article 3.png"}},{"@type":"ListItem","position":3,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/canton-fair-2026-invitation","headline":"Canton Fair 2026 Invitation","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/13\/4b\/72\/58\/635b20378a415f41\/Canton Fair 2026 Invitation.png"}},{"@type":"ListItem","position":4,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/ccf-shanghai-2026-invitation","headline":"CCF SHANGHAI 2026 Invitation","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/b8\/ee\/81\/b7\/3ebed8263cd84bc1\/CCF SHANGHAI 2026 Invitation.png"}}]}]}</script>    <script>navActive = 'News';</script>
+    <script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","name":"Breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.threestonepack.com\/"},{"@type":"ListItem","position":2,"name":"News"}]},{"@type":"ItemList","name":"News","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/resealable-pouches-hot-fill-frozen-dry-guide","headline":"Can Resealable Pouches Handle Hot-Fill, Frozen & Dry Foods? A Complete Guide","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/fa\/e6\/9e\/52\/9d07c05977517fb8\/article 4.png"}},{"@type":"ListItem","position":2,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/printed-rollstock-vs-pre-made-pouches-guide","headline":"Printed Rollstock vs. Pre-Made Pouches: How to Choose the Right Flexible Packaging for Your Business","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/da\/f4\/a0\/d2\/bbf3bc56b0fba591\/article 3.png"}},{"@type":"ListItem","position":3,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/canton-fair-2026-invitation","headline":"Canton Fair 2026 Invitation","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/13\/4b\/72\/58\/635b20378a415f41\/Canton Fair 2026 Invitation.png"}},{"@type":"ListItem","position":4,"item":{"@type":"Article","url":"https:\/\/www.threestonepack.com\/news\/ccf-shanghai-2026-invitation","headline":"CCF SHANGHAI 2026 Invitation","author":{"@type":"Person","name":"Threestone","url":"https:\/\/www.threestonepack.com\/"},"image":"https:\/\/www.threestonepack.com\/uploads\/b8\/ee\/81\/b7\/3ebed8263cd84bc1\/CCF SHANGHAI 2026 Invitation.png"}}]}]}</script>    <script>navActive = 'News';</script>
 <link rel="stylesheet" href="/assets/css/article-list.css?v=76eacb40b43a45561384939b0feace88">  <!--Start of Tawk.to Script-->
   <script type="text/javascript">
     var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
@@ -693,9 +693,18 @@ const YFLPS = new Proxy({}, {
                         <a class="nav-link" href="/about/">
                             About                        </a>
                     </li>
-                                        <li class="nav-item">
-                        <a class="nav-link" href="/news/">
+                                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/news/">
                             News                        </a>
+                        <button class="nav-mobile-toggle" type="button" aria-expanded="false" aria-label="Toggle News">
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                                            <li>
+                    <a class="dropdown-item" href="/blog">
+                        Blog                    </a>
+                </li>
+                                        </ul>
                     </li>
                                         </ul>
 
@@ -724,7 +733,7 @@ const YFLPS = new Proxy({}, {
     <nav class="site-breadcrumb-wrap" aria-label="Breadcrumb">
       <ol class="site-breadcrumb">
                               <li class="site-breadcrumb-item"><a href="/">Home</a></li>
-                                        <li class="site-breadcrumb-item is-current" aria-current="page">Packaging News &amp; Industry Updates | Threestone</li>
+                                        <li class="site-breadcrumb-item is-current" aria-current="page">News</li>
                         </ol>
     </nav>
   </div>
@@ -741,8 +750,6 @@ const YFLPS = new Proxy({}, {
                                 Company News                            </a>
                                                                                                 <a href="/news/industry-insights/" class="category-filter-btn">
                                 Industry Insights                            </a>
-                                                                                                <a href="/news/blog/" class="category-filter-btn">
-                                blog                            </a>
                                                             </div>
             </div>
                 
@@ -831,8 +838,8 @@ const YFLPS = new Proxy({}, {
                     <div class="footer-contact-block footer-contact-item">
                         <span class="footer-icon"><i class="fa-solid fa-envelope"></i></span>
                         <div>
-                                                                                        <a href="/cdn-cgi/l/email-protection#6a190b060f192a59060f0344090507"><span class="__cf_email__" data-cfemail="691a08050c1a295a050c00470a0604">[email&nbsp;protected]</span></a>
-                                                            <a href="/cdn-cgi/l/email-protection#5625373a332516223e24333325223938337835393b783538"><span class="__cf_email__" data-cfemail="a0d3c1ccc5d3e0d4c8d2c5c5d3d4cfcec58ec3cfcd8ec3ce">[email&nbsp;protected]</span></a>
+                                                                                        <a href="/cdn-cgi/l/email-protection#f88b99949d8bb8cb949d91d69b9795"><span class="__cf_email__" data-cfemail="b2c1d3ded7c1f281ded7db9cd1dddf">[email&nbsp;protected]</span></a>
+                                                            <a href="/cdn-cgi/l/email-protection#98ebf9f4fdebd8ecf0eafdfdebecf7f6fdb6fbf7f5b6fbf6"><span class="__cf_email__" data-cfemail="ee9d8f828b9dae9a869c8b8b9d9a81808bc08d8183c08d80">[email&nbsp;protected]</span></a>
                                                     </div>
                     </div>
                 </div>
