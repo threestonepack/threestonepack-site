@@ -65,13 +65,23 @@
 }
 
 .article-body {
-    font-size: var(--fs-md);
-    line-height: var(--lh-loose);
-    color: var(--color-text);
+    color: #26374b;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
     margin-bottom: var(--space-10);
 }
 
-.article-body p { margin-bottom: var(--space-6); }
+/* Imported captions and body text can carry an editor-inserted font. */
+.article-body :is(p, li, h1, h2, h3, h4, figcaption) span[style*="font-family"] {
+    font-family: inherit !important;
+}
+
+.article-body p {
+    margin: 0 0 18px;
+    line-height: 1.76;
+}
 
 .article-body img {
     max-width: 100%;
@@ -80,26 +90,53 @@
     margin: var(--space-6) 0;
 }
 
-.article-body h2,
+.article-body h1 {
+    margin: 10px 0 20px;
+    color: #06347c;
+    font-size: clamp(28px, 3.1vw, 39px);
+    font-weight: 750;
+    line-height: 1.22;
+}
+
+.article-body h2 {
+    margin: 44px 0 18px;
+    color: #06347c;
+    font-size: clamp(22px, 2.1vw, 28px);
+    font-weight: 740;
+    line-height: 1.3;
+}
+
 .article-body h3,
 .article-body h4 {
-    margin-top: var(--space-8);
-    margin-bottom: var(--space-4);
-    font-weight: var(--fw-bold);
-    color: var(--brand-primary);
-    line-height: var(--lh-snug);
+    margin: 26px 0 12px;
+    color: #0b4c92;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.45;
 }
 
-.article-body h2 { font-size: var(--fs-2xl); }
-.article-body h3 { font-size: var(--fs-xl); }
-.article-body h4 { font-size: var(--fs-lg); }
+.article-body h4 { font-size: 17px; }
 
 .article-body a {
-    color: var(--color-link);
+    color: #0759ae;
     text-decoration: underline;
-    text-underline-offset: 2px;
+    text-underline-offset: 3px;
 }
-.article-body a:hover { color: var(--color-link-hover); }
+
+.article-body a:hover { color: #003d81; }
+
+.article-body :is(ol, ul) {
+    margin: 0 0 24px;
+    padding-left: 24px;
+}
+
+.article-body li {
+    margin: 0 0 12px;
+    padding-left: 4px;
+}
+
+.article-body strong { font-weight: 700; }
+.article-body :is(h1, h2, h3, h4) strong { font-weight: inherit; }
 
 .article-body blockquote {
     margin: var(--space-6) 0;
@@ -361,15 +398,113 @@
     padding: var(--space-5) 0;
 }
 
-/* —— Responsive Tables —— */
-.article-body .table-responsive {
+/* —— Tables in article content —— */
+.article-body figure:has(table) {
+    max-width: 100%;
+    margin: 22px 0 28px;
+}
+
+.article-body figure:has(table) > figcaption {
+    padding-bottom: 12px;
+    color: #06347c !important;
+    font-size: 17px !important;
+    font-weight: 750 !important;
+    line-height: 1.4;
+}
+
+.article-body .table-responsive,
+.article-body figure > div:has(> table) {
+    max-width: 100%;
     overflow-x: auto;
+    border: 1px solid #d8e3f0;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(3, 42, 87, .06);
+    overscroll-behavior-inline: contain;
     -webkit-overflow-scrolling: touch;
-    margin: var(--space-6) 0;
+    margin: 22px 0 28px;
+}
+
+.article-body figure .table-responsive,
+.article-body figure > div:has(> table) { margin: 0; }
+
+.article-body figure:has(table) > figcaption + div { margin-top: 4px; }
+.article-body figure > div:has(> .table-responsive) { margin-bottom: 28px; }
+
+.article-body .table-responsive:focus-visible,
+.article-body figure > div:has(> table):focus-visible {
+    outline: 3px solid #3a77bb;
+    outline-offset: 3px;
 }
 
 .article-body table {
-    margin: var(--space-6) 0;
+    width: 100%;
+    margin: 22px 0 28px;
+    border: 0;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    color: #26374b !important;
+    background: #fff;
+    font-size: 14px !important;
+    line-height: 1.53 !important;
+}
+
+.article-body .table-responsive table,
+.article-body figure table { margin: 0; }
+
+/* Imported tables carry inline cell styles that take precedence over ordinary rules. */
+.article-body table :is(th, td) {
+    padding: 13px 15px !important;
+    border: 0 !important;
+    border-right: 1px solid #e2eaf4 !important;
+    border-bottom: 1px solid #e2eaf4 !important;
+    text-align: left !important;
+    vertical-align: top !important;
+    word-break: normal;
+    white-space: normal;
+    box-shadow: none;
+}
+
+.article-body table :is(th, td):last-child { border-right: 0 !important; }
+.article-body table tbody tr:last-child td { border-bottom: 0 !important; }
+
+.article-body table th {
+    color: #fff !important;
+    background-color: #003c83 !important;
+    font-size: 13px;
+    letter-spacing: .02em;
+    font-weight: 750 !important;
+}
+
+.article-body table tbody td {
+    color: #26374b !important;
+    background-color: transparent;
+}
+
+.article-body table tbody tr { background-color: #fff !important; }
+.article-body table tbody tr:nth-child(even) { background-color: #f2f7fd !important; }
+.article-body table tbody tr:hover { background-color: #eaf3fe !important; }
+.article-body table tbody td:first-child {
+    color: #093f81 !important;
+    font-weight: 700;
+}
+
+.article-body table:has(> thead > tr > :nth-child(5)) { min-width: 1000px; }
+
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) {
+    table-layout: fixed;
+}
+
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) thead th:nth-child(1) { width: 16%; }
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) thead th:nth-child(2) { width: 18%; }
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) thead th:nth-child(3) { width: 22%; }
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) thead th:nth-child(4) { width: 20%; }
+.article-body figure table:has(> thead > tr > :nth-child(5):last-child) thead th:nth-child(5) { width: 24%; }
+
+.article-body .ts-foodbags-matrix__cue {
+    display: none;
+    margin: 9px 0 0;
+    color: #60758d;
+    font-size: 12px;
 }
 
 /* ============================================================
@@ -386,6 +521,14 @@
 
 @media (max-width: 767.98px) {
     .article-title { font-size: var(--fs-2xl); }
-    .article-body { font-size: var(--fs-base); }
     .section-title { font-size: var(--fs-xl); }
+}
+
+@media (max-width: 680px) {
+    .article-body { font-size: 15px; }
+    .article-body h2 { margin-top: 36px; }
+    .article-body table { font-size: 13px !important; }
+    .article-body table:has(> thead > tr > :nth-child(5)) { min-width: 940px; }
+    .article-body table :is(th, td) { padding: 12px !important; }
+    .article-body .ts-foodbags-matrix__cue { display: block; }
 }
